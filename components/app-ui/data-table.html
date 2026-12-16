@@ -1,0 +1,61 @@
+<!--
+title: Data table
+description: Orders table in a labelled section with a header action, status badges, right-aligned amounts in PKR, row actions with accessible names and horizontal scrolling on phones.
+-->
+<section class="rounded-2xl bg-white ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800" aria-labelledby="data-table-title">
+  <div class="flex flex-wrap items-center justify-between gap-3 p-4 sm:px-6">
+    <div>
+      <h2 id="data-table-title" class="font-semibold text-slate-900 dark:text-white">Recent orders</h2>
+      <p class="text-sm text-slate-500 dark:text-slate-400">Orders from the last 7 days.</p>
+    </div>
+    <a href="#" class="rounded-lg bg-indigo-600 px-3 py-2 text-sm font-semibold text-white hover:bg-indigo-500">Export CSV</a>
+  </div>
+  <div class="relative overflow-x-auto">
+    <table class="w-full min-w-[40rem] text-left text-sm">
+      <thead class="border-y border-slate-200 bg-slate-50 text-xs tracking-wide text-slate-500 uppercase dark:border-slate-800 dark:bg-slate-800/50 dark:text-slate-400">
+        <tr>
+          <th scope="col" class="px-4 py-3 font-medium sm:px-6">Order</th>
+          <th scope="col" class="px-4 py-3 font-medium">Customer</th>
+          <th scope="col" class="px-4 py-3 font-medium">City</th>
+          <th scope="col" class="px-4 py-3 font-medium">Status</th>
+          <th scope="col" class="px-4 py-3 text-right font-medium">Amount</th>
+          <th scope="col" class="px-4 py-3 sm:px-6"><span class="sr-only">Actions</span></th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-slate-200 text-slate-700 dark:divide-slate-800 dark:text-slate-300">
+        <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/40">
+          <td class="px-4 py-3 font-medium text-slate-900 sm:px-6 dark:text-white">#10482</td>
+          <td class="px-4 py-3">Ayesha Rauf</td>
+          <td class="px-4 py-3">Lahore</td>
+          <td class="px-4 py-3"><span class="rounded-full bg-emerald-50 px-2 py-0.5 text-xs font-medium text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">Delivered</span></td>
+          <td class="px-4 py-3 text-right tabular-nums">Rs 8,350</td>
+          <td class="px-4 py-3 text-right sm:px-6"><a href="#" class="font-medium text-indigo-600 hover:underline dark:text-indigo-400">View<span class="sr-only"> order 10482</span></a></td>
+        </tr>
+        <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/40">
+          <td class="px-4 py-3 font-medium text-slate-900 sm:px-6 dark:text-white">#10481</td>
+          <td class="px-4 py-3">Bilal Khan</td>
+          <td class="px-4 py-3">Karachi</td>
+          <td class="px-4 py-3"><span class="rounded-full bg-sky-50 px-2 py-0.5 text-xs font-medium text-sky-700 dark:bg-sky-500/10 dark:text-sky-300">Shipped</span></td>
+          <td class="px-4 py-3 text-right tabular-nums">Rs 12,900</td>
+          <td class="px-4 py-3 text-right sm:px-6"><a href="#" class="font-medium text-indigo-600 hover:underline dark:text-indigo-400">View<span class="sr-only"> order 10481</span></a></td>
+        </tr>
+        <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/40">
+          <td class="px-4 py-3 font-medium text-slate-900 sm:px-6 dark:text-white">#10480</td>
+          <td class="px-4 py-3">Maria Naveed</td>
+          <td class="px-4 py-3">Islamabad</td>
+          <td class="px-4 py-3"><span class="rounded-full bg-amber-50 px-2 py-0.5 text-xs font-medium text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">Processing</span></td>
+          <td class="px-4 py-3 text-right tabular-nums">Rs 3,250</td>
+          <td class="px-4 py-3 text-right sm:px-6"><a href="#" class="font-medium text-indigo-600 hover:underline dark:text-indigo-400">View<span class="sr-only"> order 10480</span></a></td>
+        </tr>
+        <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/40">
+          <td class="px-4 py-3 font-medium text-slate-900 sm:px-6 dark:text-white">#10479</td>
+          <td class="px-4 py-3">Hamza Siddiqui</td>
+          <td class="px-4 py-3">Multan</td>
+          <td class="px-4 py-3"><span class="rounded-full bg-rose-50 px-2 py-0.5 text-xs font-medium text-rose-700 dark:bg-rose-500/10 dark:text-rose-300">Returned</span></td>
+          <td class="px-4 py-3 text-right tabular-nums">Rs 4,490</td>
+          <td class="px-4 py-3 text-right sm:px-6"><a href="#" class="font-medium text-indigo-600 hover:underline dark:text-indigo-400">View<span class="sr-only"> order 10479</span></a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>

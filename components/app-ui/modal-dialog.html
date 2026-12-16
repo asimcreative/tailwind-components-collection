@@ -1,0 +1,21 @@
+<!--
+title: Confirm dialog
+description: Destructive confirmation dialog on a native dialog element with a warning icon, title, description and two buttons. Shown open here; call showModal() in your page.
+-->
+<div class="grid place-items-center rounded-2xl bg-slate-900/60 p-6 py-16 dark:bg-black/70">
+  <dialog open class="relative m-0 w-full max-w-md rounded-2xl bg-white p-6 text-left shadow-xl ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-700" aria-labelledby="modal-dialog-title" aria-describedby="modal-dialog-desc">
+    <div class="flex gap-4">
+      <span class="grid size-11 shrink-0 place-items-center rounded-full bg-rose-100 text-rose-600 dark:bg-rose-500/15 dark:text-rose-400" aria-hidden="true">
+        <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+      </span>
+      <div>
+        <h2 id="modal-dialog-title" class="text-lg font-semibold text-slate-900 dark:text-white">Delete this project?</h2>
+        <p id="modal-dialog-desc" class="mt-2 text-sm text-slate-600 dark:text-slate-400">All pages, files and analytics for "Spring Sale" will be removed. This cannot be undone.</p>
+      </div>
+    </div>
+    <form method="dialog" class="mt-6 flex flex-col-reverse gap-3 sm:flex-row sm:justify-end">
+      <button type="submit" value="cancel" class="rounded-lg px-4 py-2 text-sm font-semibold text-slate-700 ring-1 ring-slate-300 hover:bg-slate-50 dark:text-slate-200 dark:ring-slate-700 dark:hover:bg-slate-800">Cancel</button>
+      <button type="submit" value="delete" class="rounded-lg bg-rose-600 px-4 py-2 text-sm font-semibold text-white hover:bg-rose-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-600">Delete project</button>
+    </form>
+  </dialog>
+</div>

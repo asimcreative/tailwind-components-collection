@@ -1,0 +1,35 @@
+<!--
+title: Alerts
+description: Success, info, warning and error alerts with icons, titles, text, an action link and a dismiss button. Errors use role="alert".
+-->
+<div class="mx-auto max-w-2xl space-y-4">
+  <div class="flex gap-3 rounded-xl bg-emerald-50 p-4 ring-1 ring-emerald-200 dark:bg-emerald-500/10 dark:ring-emerald-500/30" role="status">
+    <svg class="size-5 shrink-0 text-emerald-600 dark:text-emerald-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm3.86-9.86a.75.75 0 1 0-1.22-.88l-3.24 4.5-1.6-1.6a.75.75 0 0 0-1.06 1.06l2.25 2.25a.75.75 0 0 0 1.14-.09l3.73-5.24Z" clip-rule="evenodd"/></svg>
+    <div class="flex-1 text-sm">
+      <p class="font-semibold text-emerald-900 dark:text-emerald-200">Order placed</p>
+      <p class="mt-1 text-emerald-800 dark:text-emerald-300">Order #10482 is confirmed. You will get an SMS when it ships.</p>
+    </div>
+    <button type="button" class="self-start rounded-md p-1 text-emerald-700 hover:bg-emerald-100 dark:text-emerald-300 dark:hover:bg-emerald-500/20"><span class="sr-only">Dismiss</span><svg class="size-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M6.3 5.3a1 1 0 0 1 1.4 0L10 7.6l2.3-2.3a1 1 0 1 1 1.4 1.4L11.4 9l2.3 2.3a1 1 0 0 1-1.4 1.4L10 10.4l-2.3 2.3a1 1 0 0 1-1.4-1.4L8.6 9 6.3 6.7a1 1 0 0 1 0-1.4Z"/></svg></button>
+  </div>
+  <div class="flex gap-3 rounded-xl bg-sky-50 p-4 ring-1 ring-sky-200 dark:bg-sky-500/10 dark:ring-sky-500/30" role="status">
+    <svg class="size-5 shrink-0 text-sky-600 dark:text-sky-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0Zm-7-4a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM9 9a.75.75 0 0 0 0 1.5h.25v2.75a.75.75 0 0 0 1.5 0V9.75A.75.75 0 0 0 10 9H9Z" clip-rule="evenodd"/></svg>
+    <p class="flex-1 text-sm text-sky-800 dark:text-sky-300">A new version is available. <a href="#" class="font-semibold underline">See what changed</a></p>
+  </div>
+  <div class="flex gap-3 rounded-xl bg-amber-50 p-4 ring-1 ring-amber-200 dark:bg-amber-500/10 dark:ring-amber-500/30" role="status">
+    <svg class="size-5 shrink-0 text-amber-500 dark:text-amber-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8.49 2.9c.66-1.15 2.36-1.15 3.02 0l6.28 10.92c.66 1.15-.17 2.6-1.5 2.6H3.7c-1.33 0-2.16-1.45-1.5-2.6L8.49 2.9ZM10 6a.75.75 0 0 1 .75.75v3.5a.75.75 0 0 1-1.5 0v-3.5A.75.75 0 0 1 10 6Zm0 9a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" clip-rule="evenodd"/></svg>
+    <div class="flex-1 text-sm">
+      <p class="font-semibold text-amber-900 dark:text-amber-200">Your plan renews in 3 days</p>
+      <p class="mt-1 text-amber-800 dark:text-amber-300">Rs 14,388 will be charged to the card ending in 4242.</p>
+    </div>
+  </div>
+  <div class="flex gap-3 rounded-xl bg-rose-50 p-4 ring-1 ring-rose-200 dark:bg-rose-500/10 dark:ring-rose-500/30" role="alert">
+    <svg class="size-5 shrink-0 text-rose-600 dark:text-rose-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16ZM8.28 7.22a.75.75 0 0 0-1.06 1.06L8.94 10l-1.72 1.72a.75.75 0 1 0 1.06 1.06L10 11.06l1.72 1.72a.75.75 0 1 0 1.06-1.06L11.06 10l1.72-1.72a.75.75 0 0 0-1.06-1.06L10 8.94 8.28 7.22Z" clip-rule="evenodd"/></svg>
+    <div class="flex-1 text-sm">
+      <p class="font-semibold text-rose-900 dark:text-rose-200">There were 2 problems with your form</p>
+      <ul class="mt-1 list-disc pl-5 text-rose-800 dark:text-rose-300">
+        <li>Enter a mobile number like 0300 0000000</li>
+        <li>Choose a city</li>
+      </ul>
+    </div>
+  </div>
+</div>
