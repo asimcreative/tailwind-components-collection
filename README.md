@@ -90,6 +90,10 @@ Forms post to `#` with `method="post"`. Set your own `action`, and add your
 framework's CSRF field, e.g. `@csrf` in Laravel Blade or `wp_nonce_field()` in
 WordPress. Field names (`name`, `email`, `phone`, `city`, ...) are already set.
 
+In the live preview the forms do not submit: the gallery script cancels the
+submit and shows a small "Demo only" note, because GitHub Pages answers a form
+POST with an error. The HTML you copy is unchanged.
+
 ### The confirm dialog
 
 The preview shows the `<dialog>` open. In your page, remove the `open`
