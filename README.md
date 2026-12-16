@@ -35,7 +35,7 @@ Every component:
   except Tailwind itself.
 - Supports **dark mode** with `dark:` variants.
 - Is **responsive** from 360 px phones to wide screens.
-- Needs **no JavaScript**. Menus, the FAQ accordion and dropdowns use
+- Needs **no JavaScript**. The mobile menu and the FAQ accordion use
   `<details>`/`<summary>`; the dialog uses the native `<dialog>` element.
 - Uses **no images or icon fonts**. Icons, logos and illustrations are inline
   SVG; avatars are initials.
