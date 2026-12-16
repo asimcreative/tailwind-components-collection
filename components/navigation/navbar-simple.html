@@ -1,0 +1,33 @@
+<!--
+title: Simple navbar
+description: Logo, links and a sign-in button. On phones the links move into a dropdown built on details/summary, so it works without JavaScript.
+-->
+<header class="rounded-2xl bg-white ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between gap-6 px-4 py-3 sm:px-6" aria-label="Main navigation">
+    <a href="#" class="flex items-center gap-2 text-lg font-bold text-slate-900 dark:text-white">
+      <svg class="size-8 text-indigo-600 dark:text-indigo-400" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3 4 9.5v13L16 29l12-6.5v-13L16 3Zm0 3.4 8.6 4.6L16 15.6 7.4 11 16 6.4Z"/></svg>
+      Acme
+    </a>
+    <ul class="hidden items-center gap-8 text-sm font-medium text-slate-700 md:flex dark:text-slate-300">
+      <li><a href="#" class="text-indigo-600 dark:text-indigo-400" aria-current="page">Product</a></li>
+      <li><a href="#" class="hover:text-indigo-600 dark:hover:text-indigo-400">Features</a></li>
+      <li><a href="#" class="hover:text-indigo-600 dark:hover:text-indigo-400">Pricing</a></li>
+      <li><a href="#" class="hover:text-indigo-600 dark:hover:text-indigo-400">Blog</a></li>
+    </ul>
+    <a href="#" class="hidden rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-700 md:inline-block dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200">Sign in</a>
+    <details class="group relative md:hidden">
+      <summary class="flex cursor-pointer list-none items-center rounded-lg p-2 text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800 [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg class="size-6 group-open:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg class="hidden size-6 group-open:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </summary>
+      <div class="absolute right-0 z-10 mt-2 w-56 rounded-xl bg-white p-2 shadow-lg ring-1 ring-slate-200 dark:bg-slate-800 dark:ring-slate-700">
+        <a href="#" class="block rounded-lg px-3 py-2 text-sm font-medium text-indigo-600 dark:text-indigo-400">Product</a>
+        <a href="#" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-700">Features</a>
+        <a href="#" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-700">Pricing</a>
+        <a href="#" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-700">Blog</a>
+        <a href="#" class="mt-2 block rounded-lg bg-slate-900 px-3 py-2 text-center text-sm font-semibold text-white dark:bg-white dark:text-slate-900">Sign in</a>
+      </div>
+    </details>
+  </nav>
+</header>

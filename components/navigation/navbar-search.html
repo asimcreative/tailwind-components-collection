@@ -1,0 +1,39 @@
+<!--
+title: Navbar with search and profile
+description: App header with a search field, notification bell with a dot and an avatar menu. The search collapses to an icon on small screens.
+-->
+<header class="rounded-2xl bg-slate-900 text-white dark:bg-black dark:ring-1 dark:ring-slate-800">
+  <div class="flex items-center gap-4 px-4 py-3 sm:px-6">
+    <a href="#" class="flex shrink-0 items-center gap-2 font-semibold">
+      <span class="grid size-8 place-items-center rounded-lg bg-indigo-500 text-sm font-bold" aria-hidden="true">Q</span>
+      <span class="hidden sm:inline">Quantly</span>
+    </a>
+    <nav aria-label="App sections" class="hidden lg:block">
+      <ul class="flex gap-1 text-sm">
+        <li><a href="#" class="rounded-md bg-white/10 px-3 py-2 font-medium" aria-current="page">Dashboard</a></li>
+        <li><a href="#" class="rounded-md px-3 py-2 text-slate-300 hover:bg-white/5 hover:text-white">Projects</a></li>
+        <li><a href="#" class="rounded-md px-3 py-2 text-slate-300 hover:bg-white/5 hover:text-white">Reports</a></li>
+      </ul>
+    </nav>
+    <form class="ml-auto hidden w-full max-w-xs sm:block" role="search" action="#">
+      <label for="navbar-search-q" class="sr-only">Search</label>
+      <div class="relative">
+        <svg class="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-slate-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9 3.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11ZM2 9a7 7 0 1 1 12.45 4.39l3.08 3.08a.75.75 0 1 1-1.06 1.06l-3.08-3.08A7 7 0 0 1 2 9Z" clip-rule="evenodd"/></svg>
+        <input id="navbar-search-q" name="q" type="search" placeholder="Search..." class="w-full rounded-lg border-0 bg-white/10 py-2 pr-3 pl-9 text-sm text-white placeholder:text-slate-400 focus:bg-white/15 focus:ring-2 focus:ring-indigo-400 focus:outline-none">
+        <button type="submit" class="sr-only">Search</button>
+      </div>
+    </form>
+    <a href="#" class="ml-auto rounded-lg p-2 text-slate-300 hover:bg-white/10 hover:text-white sm:hidden">
+      <span class="sr-only">Search</span>
+      <svg class="size-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9 3.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11ZM2 9a7 7 0 1 1 12.45 4.39l3.08 3.08a.75.75 0 1 1-1.06 1.06l-3.08-3.08A7 7 0 0 1 2 9Z" clip-rule="evenodd"/></svg>
+    </a>
+    <button type="button" class="relative rounded-lg p-2 text-slate-300 hover:bg-white/10 hover:text-white">
+      <span class="sr-only">Notifications, 3 unread</span>
+      <svg class="size-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M10 2a6 6 0 0 0-6 6c0 1.89-.45 3.67-1.24 5.24a.75.75 0 0 0 .55 1.08c1.2.22 2.44.38 3.7.47a3 3 0 0 0 5.98 0 31.3 31.3 0 0 0 3.7-.47.75.75 0 0 0 .55-1.08A11.9 11.9 0 0 1 16 8a6 6 0 0 0-6-6Zm0 14.5a1.5 1.5 0 0 1-1.5-1.42 31.6 31.6 0 0 0 3 0A1.5 1.5 0 0 1 10 16.5Z" clip-rule="evenodd"/></svg>
+      <span class="absolute top-1.5 right-1.5 size-2 rounded-full bg-rose-500 ring-2 ring-slate-900 dark:ring-black" aria-hidden="true"></span>
+    </button>
+    <a href="#" class="grid size-9 shrink-0 place-items-center rounded-full bg-amber-400 text-sm font-semibold text-amber-950 ring-2 ring-white/20">
+      <span class="sr-only">Your profile, </span>AS
+    </a>
+  </div>
+</header>
