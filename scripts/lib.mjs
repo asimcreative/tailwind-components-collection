@@ -107,7 +107,7 @@ export function renderComponent(c) {
       <span class="copy-label">Copy HTML</span>
     </button>
   </header>
-  <div class="preview overflow-x-auto bg-slate-50 p-4 sm:p-6 dark:bg-slate-950">
+  <div class="preview relative overflow-x-auto bg-slate-50 p-4 sm:p-6 dark:bg-slate-950">
 ${indent(c.html, 4)}
   </div>
   <details class="border-t border-slate-200 dark:border-slate-800">
