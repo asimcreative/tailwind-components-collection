@@ -1,0 +1,52 @@
+<!--
+title: Cart with order summary
+description: Shopping cart lines with quantity selects and remove buttons, plus an order summary with subtotal, delivery, COD fee and total in PKR.
+-->
+<section class="rounded-2xl bg-white p-6 sm:p-8 dark:bg-slate-900">
+  <h2 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">Shopping cart</h2>
+  <div class="mt-6 grid gap-8 lg:grid-cols-[1.6fr_1fr]">
+    <ul class="divide-y divide-slate-200 border-y border-slate-200 dark:divide-slate-800 dark:border-slate-800">
+      <li class="flex gap-4 py-5">
+        <span class="grid size-20 shrink-0 place-items-center rounded-xl bg-amber-100 text-2xl dark:bg-amber-900/40" aria-hidden="true">&#9749;</span>
+        <div class="flex flex-1 flex-col justify-between gap-2 sm:flex-row">
+          <div>
+            <h3 class="font-medium text-slate-900 dark:text-white">Ceramic mug set</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400">Set of 4 &middot; White</p>
+            <p class="mt-1 font-semibold text-slate-900 dark:text-white">Rs 2,400</p>
+          </div>
+          <div class="flex items-start gap-3">
+            <label for="cart-summary-qty-1" class="sr-only">Quantity, Ceramic mug set</label>
+            <select id="cart-summary-qty-1" class="rounded-lg border-0 py-1.5 pr-8 pl-3 text-sm ring-1 ring-slate-300 dark:bg-slate-800 dark:text-white dark:ring-slate-700"><option>1</option><option selected>2</option><option>3</option></select>
+            <button type="button" class="p-1.5 text-slate-400 hover:text-rose-600"><span class="sr-only">Remove Ceramic mug set</span><svg class="size-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M6.3 5.3a1 1 0 0 1 1.4 0L10 7.6l2.3-2.3a1 1 0 1 1 1.4 1.4L11.4 9l2.3 2.3a1 1 0 0 1-1.4 1.4L10 10.4l-2.3 2.3a1 1 0 0 1-1.4-1.4L8.6 9 6.3 6.7a1 1 0 0 1 0-1.4Z"/></svg></button>
+          </div>
+        </div>
+      </li>
+      <li class="flex gap-4 py-5">
+        <span class="grid size-20 shrink-0 place-items-center rounded-xl bg-sky-100 text-2xl dark:bg-sky-900/40" aria-hidden="true">&#127890;</span>
+        <div class="flex flex-1 flex-col justify-between gap-2 sm:flex-row">
+          <div>
+            <h3 class="font-medium text-slate-900 dark:text-white">School backpack</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400">Navy blue</p>
+            <p class="mt-1 font-semibold text-slate-900 dark:text-white">Rs 3,250</p>
+          </div>
+          <div class="flex items-start gap-3">
+            <label for="cart-summary-qty-2" class="sr-only">Quantity, School backpack</label>
+            <select id="cart-summary-qty-2" class="rounded-lg border-0 py-1.5 pr-8 pl-3 text-sm ring-1 ring-slate-300 dark:bg-slate-800 dark:text-white dark:ring-slate-700"><option selected>1</option><option>2</option><option>3</option></select>
+            <button type="button" class="p-1.5 text-slate-400 hover:text-rose-600"><span class="sr-only">Remove School backpack</span><svg class="size-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M6.3 5.3a1 1 0 0 1 1.4 0L10 7.6l2.3-2.3a1 1 0 1 1 1.4 1.4L11.4 9l2.3 2.3a1 1 0 0 1-1.4 1.4L10 10.4l-2.3 2.3a1 1 0 0 1-1.4-1.4L8.6 9 6.3 6.7a1 1 0 0 1 0-1.4Z"/></svg></button>
+          </div>
+        </div>
+      </li>
+    </ul>
+    <section class="h-fit rounded-2xl bg-slate-50 p-6 dark:bg-slate-800" aria-labelledby="cart-summary-title">
+      <h3 id="cart-summary-title" class="font-semibold text-slate-900 dark:text-white">Order summary</h3>
+      <dl class="mt-4 space-y-3 text-sm">
+        <div class="flex justify-between"><dt class="text-slate-600 dark:text-slate-300">Subtotal</dt><dd class="font-medium text-slate-900 dark:text-white">Rs 8,050</dd></div>
+        <div class="flex justify-between"><dt class="text-slate-600 dark:text-slate-300">Delivery (Lahore)</dt><dd class="font-medium text-slate-900 dark:text-white">Rs 200</dd></div>
+        <div class="flex justify-between"><dt class="text-slate-600 dark:text-slate-300">Cash on delivery fee</dt><dd class="font-medium text-slate-900 dark:text-white">Rs 100</dd></div>
+        <div class="flex justify-between border-t border-slate-200 pt-3 text-base dark:border-slate-700"><dt class="font-semibold text-slate-900 dark:text-white">Total</dt><dd class="font-bold text-slate-900 dark:text-white">Rs 8,350</dd></div>
+      </dl>
+      <a href="#" class="mt-6 block rounded-lg bg-indigo-600 px-4 py-3 text-center text-sm font-semibold text-white hover:bg-indigo-500">Checkout</a>
+      <p class="mt-3 text-center text-xs text-slate-500 dark:text-slate-400">Free delivery on orders over Rs 10,000</p>
+    </section>
+  </div>
+</section>

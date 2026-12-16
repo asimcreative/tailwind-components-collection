@@ -1,0 +1,76 @@
+<!--
+title: Checkout for Pakistan
+description: Delivery details with province and city, mobile number, and payment choices as radio cards: cash on delivery, JazzCash, Easypaisa and card. Fieldsets with legends.
+-->
+<section class="rounded-2xl bg-white p-6 sm:p-8 dark:bg-slate-900">
+  <form class="mx-auto max-w-2xl space-y-8" action="#" method="post">
+    <fieldset>
+      <legend class="text-lg font-semibold text-slate-900 dark:text-white">Delivery details</legend>
+      <div class="mt-4 grid gap-4 sm:grid-cols-2">
+        <div class="sm:col-span-2">
+          <label for="checkout-pakistan-name" class="block text-sm font-medium text-slate-900 dark:text-white">Full name</label>
+          <input id="checkout-pakistan-name" name="name" type="text" autocomplete="name" required class="mt-1.5 block w-full rounded-lg border-0 px-3 py-2 text-slate-900 ring-1 ring-slate-300 focus:ring-2 focus:ring-indigo-600 focus:outline-none dark:bg-slate-800 dark:text-white dark:ring-slate-700">
+        </div>
+        <div class="sm:col-span-2">
+          <label for="checkout-pakistan-address" class="block text-sm font-medium text-slate-900 dark:text-white">House, street and area</label>
+          <input id="checkout-pakistan-address" name="address" type="text" autocomplete="address-line1" required placeholder="House 12, Street 4, Gulberg III" class="mt-1.5 block w-full rounded-lg border-0 px-3 py-2 text-slate-900 ring-1 ring-slate-300 placeholder:text-slate-400 focus:ring-2 focus:ring-indigo-600 focus:outline-none dark:bg-slate-800 dark:text-white dark:ring-slate-700">
+        </div>
+        <div>
+          <label for="checkout-pakistan-province" class="block text-sm font-medium text-slate-900 dark:text-white">Province</label>
+          <select id="checkout-pakistan-province" name="province" autocomplete="address-level1" class="mt-1.5 block w-full rounded-lg border-0 px-3 py-2 text-slate-900 ring-1 ring-slate-300 dark:bg-slate-800 dark:text-white dark:ring-slate-700">
+            <option>Punjab</option>
+            <option>Sindh</option>
+            <option>Khyber Pakhtunkhwa</option>
+            <option>Balochistan</option>
+            <option>Islamabad Capital Territory</option>
+            <option>Gilgit-Baltistan</option>
+            <option>Azad Jammu and Kashmir</option>
+          </select>
+        </div>
+        <div>
+          <label for="checkout-pakistan-city" class="block text-sm font-medium text-slate-900 dark:text-white">City</label>
+          <input id="checkout-pakistan-city" name="city" type="text" autocomplete="address-level2" list="checkout-pakistan-cities" required class="mt-1.5 block w-full rounded-lg border-0 px-3 py-2 text-slate-900 ring-1 ring-slate-300 focus:ring-2 focus:ring-indigo-600 focus:outline-none dark:bg-slate-800 dark:text-white dark:ring-slate-700">
+          <datalist id="checkout-pakistan-cities">
+            <option value="Karachi"></option>
+            <option value="Lahore"></option>
+            <option value="Islamabad"></option>
+            <option value="Rawalpindi"></option>
+            <option value="Faisalabad"></option>
+            <option value="Multan"></option>
+            <option value="Hyderabad"></option>
+            <option value="Peshawar"></option>
+            <option value="Quetta"></option>
+            <option value="Sialkot"></option>
+          </datalist>
+        </div>
+        <div class="sm:col-span-2">
+          <label for="checkout-pakistan-phone" class="block text-sm font-medium text-slate-900 dark:text-white">Mobile number</label>
+          <input id="checkout-pakistan-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="0300 0000000" aria-describedby="checkout-pakistan-phone-hint" class="mt-1.5 block w-full rounded-lg border-0 px-3 py-2 text-slate-900 ring-1 ring-slate-300 placeholder:text-slate-400 focus:ring-2 focus:ring-indigo-600 focus:outline-none dark:bg-slate-800 dark:text-white dark:ring-slate-700">
+          <p id="checkout-pakistan-phone-hint" class="mt-1 text-xs text-slate-500 dark:text-slate-400">The rider will call this number before delivery.</p>
+        </div>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend class="text-lg font-semibold text-slate-900 dark:text-white">Payment</legend>
+      <div class="mt-4 grid gap-3 sm:grid-cols-2">
+        <label class="flex cursor-pointer gap-3 rounded-xl p-4 ring-1 ring-slate-300 has-[:checked]:bg-indigo-50 has-[:checked]:ring-2 has-[:checked]:ring-indigo-600 dark:ring-slate-700 dark:has-[:checked]:bg-indigo-500/10 dark:has-[:checked]:ring-indigo-400">
+          <input type="radio" name="payment" value="cod" checked class="mt-1 accent-indigo-600">
+          <span><span class="block text-sm font-semibold text-slate-900 dark:text-white">Cash on delivery</span><span class="text-xs text-slate-500 dark:text-slate-400">Pay the rider. Rs 100 fee.</span></span>
+        </label>
+        <label class="flex cursor-pointer gap-3 rounded-xl p-4 ring-1 ring-slate-300 has-[:checked]:bg-indigo-50 has-[:checked]:ring-2 has-[:checked]:ring-indigo-600 dark:ring-slate-700 dark:has-[:checked]:bg-indigo-500/10 dark:has-[:checked]:ring-indigo-400">
+          <input type="radio" name="payment" value="jazzcash" class="mt-1 accent-indigo-600">
+          <span><span class="block text-sm font-semibold text-slate-900 dark:text-white">JazzCash</span><span class="text-xs text-slate-500 dark:text-slate-400">Mobile wallet</span></span>
+        </label>
+        <label class="flex cursor-pointer gap-3 rounded-xl p-4 ring-1 ring-slate-300 has-[:checked]:bg-indigo-50 has-[:checked]:ring-2 has-[:checked]:ring-indigo-600 dark:ring-slate-700 dark:has-[:checked]:bg-indigo-500/10 dark:has-[:checked]:ring-indigo-400">
+          <input type="radio" name="payment" value="easypaisa" class="mt-1 accent-indigo-600">
+          <span><span class="block text-sm font-semibold text-slate-900 dark:text-white">Easypaisa</span><span class="text-xs text-slate-500 dark:text-slate-400">Mobile wallet</span></span>
+        </label>
+        <label class="flex cursor-pointer gap-3 rounded-xl p-4 ring-1 ring-slate-300 has-[:checked]:bg-indigo-50 has-[:checked]:ring-2 has-[:checked]:ring-indigo-600 dark:ring-slate-700 dark:has-[:checked]:bg-indigo-500/10 dark:has-[:checked]:ring-indigo-400">
+          <input type="radio" name="payment" value="card" class="mt-1 accent-indigo-600">
+          <span><span class="block text-sm font-semibold text-slate-900 dark:text-white">Debit or credit card</span><span class="text-xs text-slate-500 dark:text-slate-400">Visa, Mastercard, UnionPay</span></span>
+        </label>
+      </div>
+    </fieldset>
+    <button type="submit" class="w-full rounded-lg bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">Place order &middot; Rs 8,350</button>
+  </form>
+</section>
