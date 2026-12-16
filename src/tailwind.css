@@ -1,0 +1,31 @@
+/*
+ * Tailwind CSS 4 entry for the preview site.
+ * Only the component snippets and the gallery files are scanned, so the
+ * compiled CSS contains exactly the classes the components use.
+ * Build with: npm run build
+ */
+@import "tailwindcss" source(none);
+
+@source "../components";
+@source "../gallery";
+@source "../assets/app.js";
+
+/* Dark mode follows a .dark class on <html>, set by the theme switch. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
