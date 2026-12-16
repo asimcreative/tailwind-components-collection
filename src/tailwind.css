@@ -1,6 +1,7 @@
 /*
  * Tailwind CSS 4 entry for the preview site.
- * Only the component snippets and the gallery files are scanned, so the
+ * Only the component snippets, the gallery files and the build script (which
+ * writes the card markup around each component) are scanned, so the
  * compiled CSS contains exactly the classes the components use.
  * Build with: npm run build
  */
@@ -9,6 +10,7 @@
 @source "../components";
 @source "../gallery";
 @source "../assets/app.js";
+@source "../scripts/lib.mjs";
 
 /* Dark mode follows a .dark class on <html>, set by the theme switch. */
 @custom-variant dark (&:where(.dark, .dark *));

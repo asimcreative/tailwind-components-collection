@@ -122,7 +122,7 @@ export function renderIndex(template, components) {
   const nav = used
     .map(
       (cat) =>
-        `<li><a href="#cat-${cat.key}" class="inline-flex rounded-full border border-slate-300 bg-white px-3 py-1 text-sm text-slate-700 hover:border-indigo-500 hover:text-indigo-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-indigo-400 dark:hover:text-indigo-400">${escapeHtml(cat.title)} <span class="ml-1 text-slate-400">${components.filter((c) => c.category === cat.key).length}</span></a></li>`
+        `<li><a href="#cat-${cat.key}" class="inline-flex items-center gap-1.5 rounded-full border border-slate-300 bg-white px-3 py-1 text-sm text-slate-700 hover:border-indigo-500 hover:text-indigo-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-indigo-400 dark:hover:text-indigo-400">${escapeHtml(cat.title)} <span class="text-slate-400 dark:text-slate-500">${components.filter((c) => c.category === cat.key).length}</span></a></li>`
     )
     .join('\n          ');
   const sections = used
