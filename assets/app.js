@@ -76,6 +76,27 @@
     }, 2000);
   });
 
+  // Demo forms: the previews are static HTML on GitHub Pages, which answers a
+  // form POST with 405. Keep every preview form on the page and say it is a demo.
+  document.addEventListener('submit', function (event) {
+    var form = event.target;
+    if (!form || !form.closest || !form.closest('.preview')) return;
+    if ((form.getAttribute('method') || '').toLowerCase() === 'dialog') return;
+    event.preventDefault();
+    var note = form.nextElementSibling;
+    if (!note || !note.classList || !note.classList.contains('demo-form-note')) {
+      note = document.createElement('p');
+      note.className = 'demo-form-note mt-3 inline-block rounded-md bg-amber-100 px-2 py-1 text-xs font-medium text-amber-900';
+      note.setAttribute('role', 'status');
+      form.insertAdjacentElement('afterend', note);
+    }
+    // Set the text after the live region exists, so screen readers announce it.
+    note.textContent = '';
+    setTimeout(function () {
+      note.textContent = 'Demo only: this form does not send anything.';
+    }, 50);
+  });
+
   // Search
   var search = document.getElementById('search');
   var empty = document.getElementById('no-results');

@@ -1,6 +1,6 @@
 {
   "name": "tailwind-components-collection",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Free Tailwind CSS 4 UI components: hero, navbar, pricing, features, testimonials, CTA, footer, forms, cards, stats, team, blog, ecommerce and app UI. Copy-paste HTML with dark mode and a live preview site.",
   "private": true,
   "type": "module",

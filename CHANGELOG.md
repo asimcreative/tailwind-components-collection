@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## 1.0.1 - 2026-12-16
+
+### Fixed
+
+- Submitting one of the preview forms in the live gallery (7 forms post to `#`, plus the navbar search) sent the browser to GitHub Pages, which answered with an error page (405 for the POST forms). The gallery script now cancels the submit for forms inside a preview and shows a small "Demo only: this form does not send anything." note in a status region. `method="dialog"` forms still close their dialog, and the copied HTML is unchanged. New tests cover the behaviour.
+
 ## 1.0.0 - 2026-12-16
 
 First public release.
