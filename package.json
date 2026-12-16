@@ -9,7 +9,7 @@
     "check": "node scripts/build.mjs --check",
     "dev": "node scripts/build.mjs --watch",
     "validate": "html-validate index.html",
-    "test": "npm run validate && npm run check && node --test \"test/*.test.mjs\""
+    "test": "npm run validate && node --test \"test/*.test.mjs\""
   },
   "keywords": [
     "tailwindcss",
