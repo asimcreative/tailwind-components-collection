@@ -1,0 +1,39 @@
+{
+  "name": "tailwind-components-collection",
+  "version": "1.0.0",
+  "description": "Free Tailwind CSS 4 UI components: hero, navbar, pricing, features, testimonials, CTA, footer, forms, cards, stats, team, blog, ecommerce and app UI. Copy-paste HTML with dark mode and a live preview site.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "dev": "node scripts/build.mjs --watch",
+    "validate": "html-validate index.html",
+    "test": "npm run validate && npm run check && node --test \"test/*.test.mjs\""
+  },
+  "keywords": [
+    "tailwindcss",
+    "tailwind-components",
+    "tailwind-css-4",
+    "ui-components",
+    "html",
+    "dark-mode",
+    "landing-page",
+    "copy-paste"
+  ],
+  "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",
+  "homepage": "https://asimcreative.github.io/tailwind-components-collection/",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/asimcreative/tailwind-components-collection.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "html-validate": "11.29.0",
+    "tailwindcss": "4.3.5"
+  }
+}
