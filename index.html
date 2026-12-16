@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<!-- This page is built by scripts/build.mjs from gallery/template.html and components/.
+     Edit those sources and run: npm run build -->
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Tailwind CSS 4 Components: 4 free UI blocks with dark mode</title>
+  <meta name="description" content="4 free Tailwind CSS 4 components in plain HTML: hero sections, navbars, pricing tables, features, testimonials, CTAs, footers, forms, cards, stats, team, blog and ecommerce. Live preview, dark mode, copy the HTML.">
+  <link rel="canonical" href="https://asimcreative.github.io/tailwind-components-collection/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tailwind Components Collection">
+  <meta property="og:title" content="Tailwind CSS Components: 4 free Tailwind 4 UI components">
+  <meta property="og:description" content="Copy-paste Tailwind CSS 4 components with dark mode: heroes, navbars, pricing, features, testimonials, forms, ecommerce and app UI.">
+  <meta property="og:url" content="https://asimcreative.github.io/tailwind-components-collection/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Tailwind Components Collection">
+  <meta name="twitter:description" content="4 free Tailwind CSS 4 components with dark mode and copy buttons.">
+  <meta name="author" content="Muhammad Asim Saleem">
+  <meta name="theme-color" content="#4f46e5">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M8 13c1.3-3.3 3.6-5 7-5 5 0 5.6 3.8 8.1 4.4 1.7.4 3.2-.3 4.4-1.9-1.3 3.3-3.6 5-7 5-5 0-5.6-3.8-8.1-4.4-1.7-.4-3.2.3-4.4 1.9Zm-4 8c1.3-3.3 3.6-5 7-5 5 0 5.6 3.8 8.1 4.4 1.7.4 3.2-.3 4.4-1.9-1.3 3.3-3.6 5-7 5-5 0-5.6-3.8-8.1-4.4-1.7-.4-3.2.3-4.4 1.9Z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/tailwind.css">
+  <script>
+    // Set the theme before the first paint to avoid a flash.
+    (function () {
+      try {
+        var saved = localStorage.getItem('tcc-theme');
+        var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (dark) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    })();
+  </script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body class="min-h-screen bg-slate-100 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+  <a href="#components" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-indigo-600 focus:px-4 focus:py-2 focus:text-white">Skip to the components</a>
+
+  <header class="border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+    <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+      <div class="flex items-start justify-between gap-4">
+        <p class="text-sm font-semibold text-indigo-600 dark:text-indigo-400">Open source &middot; MIT licence &middot; Tailwind CSS 4</p>
+        <button type="button" id="theme-toggle" class="inline-flex shrink-0 items-center gap-2 rounded-lg border border-slate-300 px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800" aria-pressed="false">
+          <svg class="size-4 dark:hidden" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.46 2.2a.75.75 0 0 1 .17.8 6.5 6.5 0 0 0 8.37 8.37.75.75 0 0 1 .97.97A8 8 0 1 1 6.66 2.03a.75.75 0 0 1 .8.17Z" clip-rule="evenodd"/></svg>
+          <svg class="hidden size-4 dark:block" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 2a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0v-1.5A.75.75 0 0 1 10 2Zm0 13a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0v-1.5A.75.75 0 0 1 10 15Zm0-9a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM2 10a.75.75 0 0 1 .75-.75h1.5a.75.75 0 0 1 0 1.5h-1.5A.75.75 0 0 1 2 10Zm13 0a.75.75 0 0 1 .75-.75h1.5a.75.75 0 0 1 0 1.5h-1.5A.75.75 0 0 1 15 10Z"/></svg>
+          <span id="theme-label">Dark mode</span>
+        </button>
+      </div>
+      <h1 class="mt-4 text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl dark:text-white">Tailwind Components Collection</h1>
+      <p class="mt-4 max-w-3xl text-lg text-slate-600 dark:text-slate-300">4 free, responsive <strong class="font-semibold text-slate-900 dark:text-white">Tailwind CSS 4 components</strong> in plain HTML: hero sections, navbars, pricing tables, features, testimonials, calls to action, footers, forms, cards, stats, team, blog lists, ecommerce and application UI. Every component supports dark mode. Preview it here, press <em>Copy HTML</em> and paste it into your project.</p>
+      <ul class="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-600 dark:text-slate-400">
+        <li class="flex items-center gap-2"><span class="size-1.5 rounded-full bg-indigo-500" aria-hidden="true"></span>No JavaScript needed in the components</li>
+        <li class="flex items-center gap-2"><span class="size-1.5 rounded-full bg-indigo-500" aria-hidden="true"></span>Light and dark mode</li>
+        <li class="flex items-center gap-2"><span class="size-1.5 rounded-full bg-indigo-500" aria-hidden="true"></span>Accessible markup and focus styles</li>
+        <li class="flex items-center gap-2"><span class="size-1.5 rounded-full bg-indigo-500" aria-hidden="true"></span>No images, icons are inline SVG</li>
+      </ul>
+      <p class="mt-8 flex flex-wrap gap-3">
+        <a href="https://github.com/asimcreative/tailwind-components-collection" class="inline-flex items-center rounded-lg bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">View on GitHub</a>
+        <a href="#components" class="inline-flex items-center rounded-lg border border-slate-300 px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800">Browse components</a>
+      </p>
+    </div>
+  </header>
+
+  <div class="sticky top-0 z-40 border-b border-slate-200 bg-slate-100/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
+    <div class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3 sm:px-6 lg:flex-row lg:items-center">
+      <label for="search" class="sr-only">Search components</label>
+      <input id="search" type="search" placeholder="Search 4 components..." autocomplete="off" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/30 focus:outline-none lg:w-72 dark:border-slate-700 dark:bg-slate-900 dark:text-white">
+      <nav aria-label="Categories" class="-mx-1 overflow-x-auto">
+        <ul class="flex gap-2 px-1 lg:flex-wrap">
+          <li><a href="#cat-heroes" class="inline-flex items-center gap-1.5 rounded-full border border-slate-300 bg-white px-3 py-1 text-sm text-slate-700 hover:border-indigo-500 hover:text-indigo-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-indigo-400 dark:hover:text-indigo-400">Hero sections <span class="text-slate-400 dark:text-slate-500">4</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <main id="components" class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <p id="search-status" class="sr-only" role="status" aria-live="polite"></p>
+    <p id="no-results" class="hidden rounded-xl border border-dashed border-slate-300 p-8 text-center text-slate-600 dark:border-slate-700 dark:text-slate-400">No component matches that search.</p>
+    <div class="space-y-16">
+            <section id="cat-heroes" class="category scroll-mt-24" aria-labelledby="cat-heroes-title">
+        <h2 id="cat-heroes-title" class="mb-6 text-2xl font-bold tracking-tight text-slate-900 dark:text-white">Hero sections</h2>
+        <div class="space-y-10">
+          <article id="c-hero-centered" class="component scroll-mt-24 rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900" data-title="centered hero heroes" aria-labelledby="c-hero-centered-title">
+            <header class="flex flex-wrap items-start justify-between gap-3 border-b border-slate-200 p-4 sm:px-6 dark:border-slate-800">
+              <div class="min-w-0">
+                <h3 id="c-hero-centered-title" class="text-base font-semibold text-slate-900 dark:text-white"><a href="#c-hero-centered" class="hover:underline">Centered hero</a></h3>
+                <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">Announcement pill, large headline, supporting text and two buttons, all centred.</p>
+              </div>
+              <button type="button" class="copy-btn inline-flex shrink-0 items-center gap-2 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700" data-copy="c-hero-centered-code">
+                <svg class="size-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7 3.5A1.5 1.5 0 0 1 8.5 2h6A1.5 1.5 0 0 1 16 3.5v9a1.5 1.5 0 0 1-1.5 1.5h-6A1.5 1.5 0 0 1 7 12.5v-9Z"/><path d="M4 6.5A1.5 1.5 0 0 1 5.5 5H6v8a2 2 0 0 0 2 2h6v.5a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 4 15.5v-9Z"/></svg>
+                <span class="copy-label">Copy HTML</span>
+              </button>
+            </header>
+            <div class="preview overflow-x-auto bg-slate-50 p-4 sm:p-6 dark:bg-slate-950">
+              <section class="relative overflow-hidden rounded-2xl bg-white px-6 py-20 text-center sm:py-28 dark:bg-slate-900">
+                <div class="pointer-events-none absolute inset-x-0 -top-24 mx-auto h-64 max-w-3xl rounded-full bg-gradient-to-r from-indigo-200 via-sky-200 to-emerald-200 opacity-60 blur-3xl dark:from-indigo-900 dark:via-sky-900 dark:to-emerald-900 dark:opacity-40" aria-hidden="true"></div>
+                <div class="relative mx-auto max-w-3xl">
+                  <a href="#" class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-sm text-slate-600 hover:border-indigo-300 dark:border-slate-700 dark:bg-slate-800/70 dark:text-slate-300">
+                    <span class="rounded-full bg-indigo-600 px-2 py-0.5 text-xs font-semibold text-white">New</span>
+                    Version 2.0 is out
+                    <svg class="size-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.2 14.8a.75.75 0 0 1 0-1.06L10.94 10 7.2 6.26a.75.75 0 1 1 1.06-1.06l4.27 4.27a.75.75 0 0 1 0 1.06l-4.27 4.27a.75.75 0 0 1-1.06 0Z" clip-rule="evenodd"/></svg>
+                  </a>
+                  <h2 class="mt-8 text-4xl font-extrabold tracking-tight text-balance text-slate-900 sm:text-6xl dark:text-white">Launch your product faster than ever</h2>
+                  <p class="mt-6 text-lg text-pretty text-slate-600 dark:text-slate-300">Everything you need to plan, build and ship. Start free, invite your team and go live in an afternoon.</p>
+                  <div class="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
+                    <a href="#" class="w-full rounded-lg bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 sm:w-auto">Get started free</a>
+                    <a href="#" class="w-full rounded-lg px-5 py-3 text-sm font-semibold text-slate-900 ring-1 ring-slate-300 hover:bg-slate-50 sm:w-auto dark:text-white dark:ring-slate-700 dark:hover:bg-slate-800">Book a demo <span aria-hidden="true">&rarr;</span></a>
+                  </div>
+                </div>
+              </section>
+            </div>
+            <details class="border-t border-slate-200 dark:border-slate-800">
+              <summary class="cursor-pointer px-4 py-3 text-sm font-medium text-slate-700 hover:text-indigo-600 sm:px-6 dark:text-slate-300 dark:hover:text-indigo-400">Show code</summary>
+              <pre class="max-h-[32rem] overflow-auto bg-slate-950 p-4 text-xs leading-relaxed text-slate-100 sm:px-6"><code id="c-hero-centered-code">&lt;section class=&quot;relative overflow-hidden rounded-2xl bg-white px-6 py-20 text-center sm:py-28 dark:bg-slate-900&quot;&gt;
+            &lt;div class=&quot;pointer-events-none absolute inset-x-0 -top-24 mx-auto h-64 max-w-3xl rounded-full bg-gradient-to-r from-indigo-200 via-sky-200 to-emerald-200 opacity-60 blur-3xl dark:from-indigo-900 dark:via-sky-900 dark:to-emerald-900 dark:opacity-40&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;relative mx-auto max-w-3xl&quot;&gt;
+              &lt;a href=&quot;#&quot; class=&quot;inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-sm text-slate-600 hover:border-indigo-300 dark:border-slate-700 dark:bg-slate-800/70 dark:text-slate-300&quot;&gt;
+                &lt;span class=&quot;rounded-full bg-indigo-600 px-2 py-0.5 text-xs font-semibold text-white&quot;&gt;New&lt;/span&gt;
+                Version 2.0 is out
+                &lt;svg class=&quot;size-4&quot; viewBox=&quot;0 0 20 20&quot; fill=&quot;currentColor&quot; aria-hidden=&quot;true&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M7.2 14.8a.75.75 0 0 1 0-1.06L10.94 10 7.2 6.26a.75.75 0 1 1 1.06-1.06l4.27 4.27a.75.75 0 0 1 0 1.06l-4.27 4.27a.75.75 0 0 1-1.06 0Z&quot; clip-rule=&quot;evenodd&quot;/&gt;&lt;/svg&gt;
+              &lt;/a&gt;
+              &lt;h2 class=&quot;mt-8 text-4xl font-extrabold tracking-tight text-balance text-slate-900 sm:text-6xl dark:text-white&quot;&gt;Launch your product faster than ever&lt;/h2&gt;
+              &lt;p class=&quot;mt-6 text-lg text-pretty text-slate-600 dark:text-slate-300&quot;&gt;Everything you need to plan, build and ship. Start free, invite your team and go live in an afternoon.&lt;/p&gt;
+              &lt;div class=&quot;mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row&quot;&gt;
+                &lt;a href=&quot;#&quot; class=&quot;w-full rounded-lg bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 sm:w-auto&quot;&gt;Get started free&lt;/a&gt;
+                &lt;a href=&quot;#&quot; class=&quot;w-full rounded-lg px-5 py-3 text-sm font-semibold text-slate-900 ring-1 ring-slate-300 hover:bg-slate-50 sm:w-auto dark:text-white dark:ring-slate-700 dark:hover:bg-slate-800&quot;&gt;Book a demo &lt;span aria-hidden=&quot;true&quot;&gt;&amp;rarr;&lt;/span&gt;&lt;/a&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/section&gt;</code></pre>
+            </details>
+          </article>
+
+          <article id="c-hero-signup" class="component scroll-mt-24 rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900" data-title="hero with email signup heroes" aria-labelledby="c-hero-signup-title">
+            <header class="flex flex-wrap items-start justify-between gap-3 border-b border-slate-200 p-4 sm:px-6 dark:border-slate-800">
+              <div class="min-w-0">
+                <h3 id="c-hero-signup-title" class="text-base font-semibold text-slate-900 dark:text-white"><a href="#c-hero-signup" class="hover:underline">Hero with email signup</a></h3>
+                <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">Dark gradient hero with an inline email form for waitlists and newsletters, plus social proof.</p>
+              </div>
+              <button type="button" class="copy-btn inline-flex shrink-0 items-center gap-2 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700" data-copy="c-hero-signup-code">
+                <svg class="size-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7 3.5A1.5 1.5 0 0 1 8.5 2h6A1.5 1.5 0 0 1 16 3.5v9a1.5 1.5 0 0 1-1.5 1.5h-6A1.5 1.5 0 0 1 7 12.5v-9Z"/><path d="M4 6.5A1.5 1.5 0 0 1 5.5 5H6v8a2 2 0 0 0 2 2h6v.5a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 4 15.5v-9Z"/></svg>
+                <span class="copy-label">Copy HTML</span>
+              </button>
+            </header>
+            <div class="preview overflow-x-auto bg-slate-50 p-4 sm:p-6 dark:bg-slate-950">
+              <section class="overflow-hidden rounded-2xl bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 px-6 py-20 text-white sm:px-12 dark:from-black dark:via-indigo-950 dark:to-black">
+                <div class="mx-auto max-w-2xl text-center">
+                  <h2 class="text-4xl font-bold tracking-tight sm:text-5xl">Join the waitlist</h2>
+                  <p class="mt-4 text-lg text-indigo-100">Be the first to know when we launch. One email, no spam, unsubscribe in one click.</p>
+                  <form class="mx-auto mt-10 flex max-w-md flex-col gap-3 sm:flex-row" action="#" method="post">
+                    <label for="hero-signup-email" class="sr-only">Email address</label>
+                    <input id="hero-signup-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" class="min-w-0 flex-auto rounded-lg border-0 bg-white/10 px-4 py-3 text-white ring-1 ring-white/20 placeholder:text-indigo-200 focus:ring-2 focus:ring-white focus:outline-none">
+                    <button type="submit" class="rounded-lg bg-white px-5 py-3 text-sm font-semibold text-indigo-950 shadow-sm hover:bg-indigo-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Notify me</button>
+                  </form>
+                  <div class="mt-8 flex items-center justify-center gap-3 text-sm text-indigo-200">
+                    <div class="flex -space-x-2" aria-hidden="true">
+                      <span class="grid size-8 place-items-center rounded-full bg-pink-500 text-xs font-semibold ring-2 ring-slate-900">AK</span>
+                      <span class="grid size-8 place-items-center rounded-full bg-amber-500 text-xs font-semibold ring-2 ring-slate-900">SR</span>
+                      <span class="grid size-8 place-items-center rounded-full bg-emerald-500 text-xs font-semibold ring-2 ring-slate-900">MH</span>
+                    </div>
+                    <p>2,400+ people already signed up</p>
+                  </div>
+                </div>
+              </section>
+            </div>
+            <details class="border-t border-slate-200 dark:border-slate-800">
+              <summary class="cursor-pointer px-4 py-3 text-sm font-medium text-slate-700 hover:text-indigo-600 sm:px-6 dark:text-slate-300 dark:hover:text-indigo-400">Show code</summary>
+              <pre class="max-h-[32rem] overflow-auto bg-slate-950 p-4 text-xs leading-relaxed text-slate-100 sm:px-6"><code id="c-hero-signup-code">&lt;section class=&quot;overflow-hidden rounded-2xl bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 px-6 py-20 text-white sm:px-12 dark:from-black dark:via-indigo-950 dark:to-black&quot;&gt;
+            &lt;div class=&quot;mx-auto max-w-2xl text-center&quot;&gt;
+              &lt;h2 class=&quot;text-4xl font-bold tracking-tight sm:text-5xl&quot;&gt;Join the waitlist&lt;/h2&gt;
+              &lt;p class=&quot;mt-4 text-lg text-indigo-100&quot;&gt;Be the first to know when we launch. One email, no spam, unsubscribe in one click.&lt;/p&gt;
+              &lt;form class=&quot;mx-auto mt-10 flex max-w-md flex-col gap-3 sm:flex-row&quot; action=&quot;#&quot; method=&quot;post&quot;&gt;
+                &lt;label for=&quot;hero-signup-email&quot; class=&quot;sr-only&quot;&gt;Email address&lt;/label&gt;
+                &lt;input id=&quot;hero-signup-email&quot; name=&quot;email&quot; type=&quot;email&quot; autocomplete=&quot;email&quot; required placeholder=&quot;you@example.com&quot; class=&quot;min-w-0 flex-auto rounded-lg border-0 bg-white/10 px-4 py-3 text-white ring-1 ring-white/20 placeholder:text-indigo-200 focus:ring-2 focus:ring-white focus:outline-none&quot;&gt;
+                &lt;button type=&quot;submit&quot; class=&quot;rounded-lg bg-white px-5 py-3 text-sm font-semibold text-indigo-950 shadow-sm hover:bg-indigo-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white&quot;&gt;Notify me&lt;/button&gt;
+              &lt;/form&gt;
+              &lt;div class=&quot;mt-8 flex items-center justify-center gap-3 text-sm text-indigo-200&quot;&gt;
+                &lt;div class=&quot;flex -space-x-2&quot; aria-hidden=&quot;true&quot;&gt;
+                  &lt;span class=&quot;grid size-8 place-items-center rounded-full bg-pink-500 text-xs font-semibold ring-2 ring-slate-900&quot;&gt;AK&lt;/span&gt;
+                  &lt;span class=&quot;grid size-8 place-items-center rounded-full bg-amber-500 text-xs font-semibold ring-2 ring-slate-900&quot;&gt;SR&lt;/span&gt;
+                  &lt;span class=&quot;grid size-8 place-items-center rounded-full bg-emerald-500 text-xs font-semibold ring-2 ring-slate-900&quot;&gt;MH&lt;/span&gt;
+                &lt;/div&gt;
+                &lt;p&gt;2,400+ people already signed up&lt;/p&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/section&gt;</code></pre>
+            </details>
+          </article>
+
+          <article id="c-hero-split" class="component scroll-mt-24 rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900" data-title="split hero with illustration heroes" aria-labelledby="c-hero-split-title">
+            <header class="flex flex-wrap items-start justify-between gap-3 border-b border-slate-200 p-4 sm:px-6 dark:border-slate-800">
+              <div class="min-w-0">
+                <h3 id="c-hero-split-title" class="text-base font-semibold text-slate-900 dark:text-white"><a href="#c-hero-split" class="hover:underline">Split hero with illustration</a></h3>
+                <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">Text and buttons on the left, an inline SVG dashboard illustration on the right. Stacks on phones.</p>
+              </div>
+              <button type="button" class="copy-btn inline-flex shrink-0 items-center gap-2 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700" data-copy="c-hero-split-code">
+                <svg class="size-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7 3.5A1.5 1.5 0 0 1 8.5 2h6A1.5 1.5 0 0 1 16 3.5v9a1.5 1.5 0 0 1-1.5 1.5h-6A1.5 1.5 0 0 1 7 12.5v-9Z"/><path d="M4 6.5A1.5 1.5 0 0 1 5.5 5H6v8a2 2 0 0 0 2 2h6v.5a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 4 15.5v-9Z"/></svg>
+                <span class="copy-label">Copy HTML</span>
+              </button>
+            </header>
+            <div class="preview overflow-x-auto bg-slate-50 p-4 sm:p-6 dark:bg-slate-950">
+              <section class="rounded-2xl bg-white dark:bg-slate-900">
+                <div class="mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 lg:grid-cols-2 lg:py-24">
+                  <div>
+                    <p class="text-sm font-semibold tracking-wide text-indigo-600 uppercase dark:text-indigo-400">Analytics for small teams</p>
+                    <h2 class="mt-3 text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl dark:text-white">Know what your visitors do, without the noise</h2>
+                    <p class="mt-6 text-lg text-slate-600 dark:text-slate-300">Simple, privacy-friendly reports that load in a second. No cookie banner needed.</p>
+                    <div class="mt-8 flex flex-wrap gap-3">
+                      <a href="#" class="rounded-lg bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">Start 14-day trial</a>
+                      <a href="#" class="rounded-lg bg-slate-100 px-5 py-3 text-sm font-semibold text-slate-900 hover:bg-slate-200 dark:bg-slate-800 dark:text-white dark:hover:bg-slate-700">See live demo</a>
+                    </div>
+                    <p class="mt-6 text-sm text-slate-500 dark:text-slate-400">No credit card required &middot; Cancel any time</p>
+                  </div>
+                  <div class="rounded-2xl bg-slate-100 p-4 ring-1 ring-slate-200 dark:bg-slate-800 dark:ring-slate-700">
+                    <svg viewBox="0 0 480 320" class="h-auto w-full" role="img" aria-labelledby="hero-split-art-title">
+                      <title id="hero-split-art-title">Dashboard with a rising line chart and three stat cards</title>
+                      <rect width="480" height="320" rx="16" class="fill-white dark:fill-slate-900"/>
+                      <rect x="24" y="24" width="132" height="64" rx="10" class="fill-indigo-50 dark:fill-indigo-950"/>
+                      <rect x="174" y="24" width="132" height="64" rx="10" class="fill-emerald-50 dark:fill-emerald-950"/>
+                      <rect x="324" y="24" width="132" height="64" rx="10" class="fill-amber-50 dark:fill-amber-950"/>
+                      <rect x="40" y="40" width="60" height="8" rx="4" class="fill-indigo-300 dark:fill-indigo-700"/>
+                      <rect x="40" y="58" width="90" height="14" rx="4" class="fill-indigo-600 dark:fill-indigo-400"/>
+                      <rect x="190" y="40" width="60" height="8" rx="4" class="fill-emerald-300 dark:fill-emerald-700"/>
+                      <rect x="190" y="58" width="70" height="14" rx="4" class="fill-emerald-600 dark:fill-emerald-400"/>
+                      <rect x="340" y="40" width="60" height="8" rx="4" class="fill-amber-300 dark:fill-amber-700"/>
+                      <rect x="340" y="58" width="80" height="14" rx="4" class="fill-amber-500 dark:fill-amber-400"/>
+                      <path d="M40 270 L110 230 L170 245 L240 190 L300 200 L360 140 L440 120" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" class="stroke-indigo-600 dark:stroke-indigo-400"/>
+                      <path d="M40 270 L110 230 L170 245 L240 190 L300 200 L360 140 L440 120 L440 290 L40 290 Z" class="fill-indigo-600/10 dark:fill-indigo-400/10"/>
+                      <line x1="40" y1="290" x2="440" y2="290" stroke-width="2" class="stroke-slate-200 dark:stroke-slate-700"/>
+                    </svg>
+                  </div>
+                </div>
+              </section>
+            </div>
+            <details class="border-t border-slate-200 dark:border-slate-800">
+              <summary class="cursor-pointer px-4 py-3 text-sm font-medium text-slate-700 hover:text-indigo-600 sm:px-6 dark:text-slate-300 dark:hover:text-indigo-400">Show code</summary>
+              <pre class="max-h-[32rem] overflow-auto bg-slate-950 p-4 text-xs leading-relaxed text-slate-100 sm:px-6"><code id="c-hero-split-code">&lt;section class=&quot;rounded-2xl bg-white dark:bg-slate-900&quot;&gt;
+            &lt;div class=&quot;mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 lg:grid-cols-2 lg:py-24&quot;&gt;
+              &lt;div&gt;
+                &lt;p class=&quot;text-sm font-semibold tracking-wide text-indigo-600 uppercase dark:text-indigo-400&quot;&gt;Analytics for small teams&lt;/p&gt;
+                &lt;h2 class=&quot;mt-3 text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl dark:text-white&quot;&gt;Know what your visitors do, without the noise&lt;/h2&gt;
+                &lt;p class=&quot;mt-6 text-lg text-slate-600 dark:text-slate-300&quot;&gt;Simple, privacy-friendly reports that load in a second. No cookie banner needed.&lt;/p&gt;
+                &lt;div class=&quot;mt-8 flex flex-wrap gap-3&quot;&gt;
+                  &lt;a href=&quot;#&quot; class=&quot;rounded-lg bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600&quot;&gt;Start 14-day trial&lt;/a&gt;
+                  &lt;a href=&quot;#&quot; class=&quot;rounded-lg bg-slate-100 px-5 py-3 text-sm font-semibold text-slate-900 hover:bg-slate-200 dark:bg-slate-800 dark:text-white dark:hover:bg-slate-700&quot;&gt;See live demo&lt;/a&gt;
+                &lt;/div&gt;
+                &lt;p class=&quot;mt-6 text-sm text-slate-500 dark:text-slate-400&quot;&gt;No credit card required &amp;middot; Cancel any time&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class=&quot;rounded-2xl bg-slate-100 p-4 ring-1 ring-slate-200 dark:bg-slate-800 dark:ring-slate-700&quot;&gt;
+                &lt;svg viewBox=&quot;0 0 480 320&quot; class=&quot;h-auto w-full&quot; role=&quot;img&quot; aria-labelledby=&quot;hero-split-art-title&quot;&gt;
+                  &lt;title id=&quot;hero-split-art-title&quot;&gt;Dashboard with a rising line chart and three stat cards&lt;/title&gt;
+                  &lt;rect width=&quot;480&quot; height=&quot;320&quot; rx=&quot;16&quot; class=&quot;fill-white dark:fill-slate-900&quot;/&gt;
+                  &lt;rect x=&quot;24&quot; y=&quot;24&quot; width=&quot;132&quot; height=&quot;64&quot; rx=&quot;10&quot; class=&quot;fill-indigo-50 dark:fill-indigo-950&quot;/&gt;
+                  &lt;rect x=&quot;174&quot; y=&quot;24&quot; width=&quot;132&quot; height=&quot;64&quot; rx=&quot;10&quot; class=&quot;fill-emerald-50 dark:fill-emerald-950&quot;/&gt;
+                  &lt;rect x=&quot;324&quot; y=&quot;24&quot; width=&quot;132&quot; height=&quot;64&quot; rx=&quot;10&quot; class=&quot;fill-amber-50 dark:fill-amber-950&quot;/&gt;
+                  &lt;rect x=&quot;40&quot; y=&quot;40&quot; width=&quot;60&quot; height=&quot;8&quot; rx=&quot;4&quot; class=&quot;fill-indigo-300 dark:fill-indigo-700&quot;/&gt;
+                  &lt;rect x=&quot;40&quot; y=&quot;58&quot; width=&quot;90&quot; height=&quot;14&quot; rx=&quot;4&quot; class=&quot;fill-indigo-600 dark:fill-indigo-400&quot;/&gt;
+                  &lt;rect x=&quot;190&quot; y=&quot;40&quot; width=&quot;60&quot; height=&quot;8&quot; rx=&quot;4&quot; class=&quot;fill-emerald-300 dark:fill-emerald-700&quot;/&gt;
+                  &lt;rect x=&quot;190&quot; y=&quot;58&quot; width=&quot;70&quot; height=&quot;14&quot; rx=&quot;4&quot; class=&quot;fill-emerald-600 dark:fill-emerald-400&quot;/&gt;
+                  &lt;rect x=&quot;340&quot; y=&quot;40&quot; width=&quot;60&quot; height=&quot;8&quot; rx=&quot;4&quot; class=&quot;fill-amber-300 dark:fill-amber-700&quot;/&gt;
+                  &lt;rect x=&quot;340&quot; y=&quot;58&quot; width=&quot;80&quot; height=&quot;14&quot; rx=&quot;4&quot; class=&quot;fill-amber-500 dark:fill-amber-400&quot;/&gt;
+                  &lt;path d=&quot;M40 270 L110 230 L170 245 L240 190 L300 200 L360 140 L440 120&quot; fill=&quot;none&quot; stroke-width=&quot;5&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; class=&quot;stroke-indigo-600 dark:stroke-indigo-400&quot;/&gt;
+                  &lt;path d=&quot;M40 270 L110 230 L170 245 L240 190 L300 200 L360 140 L440 120 L440 290 L40 290 Z&quot; class=&quot;fill-indigo-600/10 dark:fill-indigo-400/10&quot;/&gt;
+                  &lt;line x1=&quot;40&quot; y1=&quot;290&quot; x2=&quot;440&quot; y2=&quot;290&quot; stroke-width=&quot;2&quot; class=&quot;stroke-slate-200 dark:stroke-slate-700&quot;/&gt;
+                &lt;/svg&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/section&gt;</code></pre>
+            </details>
+          </article>
+
+          <article id="c-hero-urdu-rtl" class="component scroll-mt-24 rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900" data-title="urdu rtl hero heroes" aria-labelledby="c-hero-urdu-rtl-title">
+            <header class="flex flex-wrap items-start justify-between gap-3 border-b border-slate-200 p-4 sm:px-6 dark:border-slate-800">
+              <div class="min-w-0">
+                <h3 id="c-hero-urdu-rtl-title" class="text-base font-semibold text-slate-900 dark:text-white"><a href="#c-hero-urdu-rtl" class="hover:underline">Urdu RTL hero</a></h3>
+                <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">Right-to-left hero in Urdu with lang=&quot;ur&quot; and dir=&quot;rtl&quot;, logical spacing and a WhatsApp order button for Pakistani shops.</p>
+              </div>
+              <button type="button" class="copy-btn inline-flex shrink-0 items-center gap-2 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700" data-copy="c-hero-urdu-rtl-code">
+                <svg class="size-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7 3.5A1.5 1.5 0 0 1 8.5 2h6A1.5 1.5 0 0 1 16 3.5v9a1.5 1.5 0 0 1-1.5 1.5h-6A1.5 1.5 0 0 1 7 12.5v-9Z"/><path d="M4 6.5A1.5 1.5 0 0 1 5.5 5H6v8a2 2 0 0 0 2 2h6v.5a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 4 15.5v-9Z"/></svg>
+                <span class="copy-label">Copy HTML</span>
+              </button>
+            </header>
+            <div class="preview overflow-x-auto bg-slate-50 p-4 sm:p-6 dark:bg-slate-950">
+              <section lang="ur" dir="rtl" class="rounded-2xl bg-emerald-50 px-6 py-16 sm:px-12 dark:bg-emerald-950">
+                <div class="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-2">
+                  <div class="text-start">
+                    <p class="inline-block rounded-full bg-emerald-600 px-3 py-1 text-sm font-semibold text-white">پورے پاکستان میں ڈیلیوری</p>
+                    <h2 class="mt-5 text-4xl leading-snug font-bold text-emerald-950 sm:text-5xl sm:leading-snug dark:text-white">اصلی ملتانی آم، سیدھے باغ سے آپ کے گھر</h2>
+                    <p class="mt-4 text-lg leading-loose text-emerald-900 dark:text-emerald-100">کیش آن ڈیلیوری کی سہولت۔ کراچی، لاہور اور اسلام آباد میں دو دن میں ڈیلیوری۔</p>
+                    <div class="mt-8 flex flex-wrap gap-3">
+                      <a href="#" class="inline-flex items-center gap-2 rounded-lg bg-emerald-600 px-5 py-3 font-semibold text-white hover:bg-emerald-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600">
+                        <svg class="size-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+                        واٹس ایپ پر آرڈر کریں
+                      </a>
+                      <a href="#" class="rounded-lg px-5 py-3 font-semibold text-emerald-900 ring-1 ring-emerald-300 hover:bg-emerald-100 dark:text-emerald-100 dark:ring-emerald-700 dark:hover:bg-emerald-900">قیمتیں دیکھیں</a>
+                    </div>
+                    <p class="mt-6 text-sm text-emerald-800 dark:text-emerald-300">رابطہ: 0300 0000000</p>
+                  </div>
+                  <div class="rounded-3xl bg-white p-8 shadow-sm ring-1 ring-emerald-100 dark:bg-emerald-900 dark:ring-emerald-800">
+                    <dl class="grid grid-cols-2 gap-6 text-center">
+                      <div>
+                        <dt class="text-sm text-emerald-700 dark:text-emerald-300">پیٹی (5 کلو)</dt>
+                        <dd class="mt-1 text-2xl font-bold text-emerald-950 dark:text-white">Rs 2,400</dd>
+                      </div>
+                      <div>
+                        <dt class="text-sm text-emerald-700 dark:text-emerald-300">پیٹی (10 کلو)</dt>
+                        <dd class="mt-1 text-2xl font-bold text-emerald-950 dark:text-white">Rs 4,500</dd>
+                      </div>
+                      <div>
+                        <dt class="text-sm text-emerald-700 dark:text-emerald-300">خوش گاہک</dt>
+                        <dd class="mt-1 text-2xl font-bold text-emerald-950 dark:text-white">12,000+</dd>
+                      </div>
+                      <div>
+                        <dt class="text-sm text-emerald-700 dark:text-emerald-300">ڈیلیوری</dt>
+                        <dd class="mt-1 text-2xl font-bold text-emerald-950 dark:text-white">48 گھنٹے</dd>
+                      </div>
+                    </dl>
+                  </div>
+                </div>
+              </section>
+            </div>
+            <details class="border-t border-slate-200 dark:border-slate-800">
+              <summary class="cursor-pointer px-4 py-3 text-sm font-medium text-slate-700 hover:text-indigo-600 sm:px-6 dark:text-slate-300 dark:hover:text-indigo-400">Show code</summary>
+              <pre class="max-h-[32rem] overflow-auto bg-slate-950 p-4 text-xs leading-relaxed text-slate-100 sm:px-6"><code id="c-hero-urdu-rtl-code">&lt;section lang=&quot;ur&quot; dir=&quot;rtl&quot; class=&quot;rounded-2xl bg-emerald-50 px-6 py-16 sm:px-12 dark:bg-emerald-950&quot;&gt;
+            &lt;div class=&quot;mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-2&quot;&gt;
+              &lt;div class=&quot;text-start&quot;&gt;
+                &lt;p class=&quot;inline-block rounded-full bg-emerald-600 px-3 py-1 text-sm font-semibold text-white&quot;&gt;پورے پاکستان میں ڈیلیوری&lt;/p&gt;
+                &lt;h2 class=&quot;mt-5 text-4xl leading-snug font-bold text-emerald-950 sm:text-5xl sm:leading-snug dark:text-white&quot;&gt;اصلی ملتانی آم، سیدھے باغ سے آپ کے گھر&lt;/h2&gt;
+                &lt;p class=&quot;mt-4 text-lg leading-loose text-emerald-900 dark:text-emerald-100&quot;&gt;کیش آن ڈیلیوری کی سہولت۔ کراچی، لاہور اور اسلام آباد میں دو دن میں ڈیلیوری۔&lt;/p&gt;
+                &lt;div class=&quot;mt-8 flex flex-wrap gap-3&quot;&gt;
+                  &lt;a href=&quot;#&quot; class=&quot;inline-flex items-center gap-2 rounded-lg bg-emerald-600 px-5 py-3 font-semibold text-white hover:bg-emerald-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600&quot;&gt;
+                    &lt;svg class=&quot;size-5&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;currentColor&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z&quot;/&gt;&lt;/svg&gt;
+                    واٹس ایپ پر آرڈر کریں
+                  &lt;/a&gt;
+                  &lt;a href=&quot;#&quot; class=&quot;rounded-lg px-5 py-3 font-semibold text-emerald-900 ring-1 ring-emerald-300 hover:bg-emerald-100 dark:text-emerald-100 dark:ring-emerald-700 dark:hover:bg-emerald-900&quot;&gt;قیمتیں دیکھیں&lt;/a&gt;
+                &lt;/div&gt;
+                &lt;p class=&quot;mt-6 text-sm text-emerald-800 dark:text-emerald-300&quot;&gt;رابطہ: 0300 0000000&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class=&quot;rounded-3xl bg-white p-8 shadow-sm ring-1 ring-emerald-100 dark:bg-emerald-900 dark:ring-emerald-800&quot;&gt;
+                &lt;dl class=&quot;grid grid-cols-2 gap-6 text-center&quot;&gt;
+                  &lt;div&gt;
+                    &lt;dt class=&quot;text-sm text-emerald-700 dark:text-emerald-300&quot;&gt;پیٹی (5 کلو)&lt;/dt&gt;
+                    &lt;dd class=&quot;mt-1 text-2xl font-bold text-emerald-950 dark:text-white&quot;&gt;Rs 2,400&lt;/dd&gt;
+                  &lt;/div&gt;
+                  &lt;div&gt;
+                    &lt;dt class=&quot;text-sm text-emerald-700 dark:text-emerald-300&quot;&gt;پیٹی (10 کلو)&lt;/dt&gt;
+                    &lt;dd class=&quot;mt-1 text-2xl font-bold text-emerald-950 dark:text-white&quot;&gt;Rs 4,500&lt;/dd&gt;
+                  &lt;/div&gt;
+                  &lt;div&gt;
+                    &lt;dt class=&quot;text-sm text-emerald-700 dark:text-emerald-300&quot;&gt;خوش گاہک&lt;/dt&gt;
+                    &lt;dd class=&quot;mt-1 text-2xl font-bold text-emerald-950 dark:text-white&quot;&gt;12,000+&lt;/dd&gt;
+                  &lt;/div&gt;
+                  &lt;div&gt;
+                    &lt;dt class=&quot;text-sm text-emerald-700 dark:text-emerald-300&quot;&gt;ڈیلیوری&lt;/dt&gt;
+                    &lt;dd class=&quot;mt-1 text-2xl font-bold text-emerald-950 dark:text-white&quot;&gt;48 گھنٹے&lt;/dd&gt;
+                  &lt;/div&gt;
+                &lt;/dl&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/section&gt;</code></pre>
+            </details>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+    <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-8 text-sm text-slate-600 sm:flex-row sm:justify-between sm:px-6 dark:text-slate-400">
+      <p>Built by <a href="https://www.asimsaleem.dev" class="font-medium text-indigo-600 hover:underline dark:text-indigo-400">Asim Saleem</a>. 4 components in 1 categories, MIT licensed.</p>
+      <p><a href="https://github.com/asimcreative/tailwind-components-collection" class="font-medium text-indigo-600 hover:underline dark:text-indigo-400">Source on GitHub</a></p>
+    </div>
+  </footer>
+  <p id="copy-status" class="sr-only" role="status" aria-live="polite"></p>
+</body>
+</html>
