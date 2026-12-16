@@ -86,11 +86,22 @@ export function escapeHtml(s) {
   return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
+/**
+ * Indent markup for readable page source, but never inside <pre>: the code
+ * blocks must stay byte for byte what the Copy HTML button puts on the clipboard.
+ */
 function indent(text, spaces) {
   const pad = ' '.repeat(spaces);
+  let inPre = false;
   return text
     .split('\n')
-    .map((l) => (l.trim() ? pad + l : ''))
+    .map((l) => {
+      const keep = inPre;
+      if (/<pre[\s>]/.test(l)) inPre = true;
+      if (l.includes('</pre>')) inPre = false;
+      if (keep) return l;
+      return l.trim() ? pad + l : '';
+    })
     .join('\n');
 }
 
