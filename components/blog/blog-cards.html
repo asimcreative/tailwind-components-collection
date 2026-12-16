@@ -1,0 +1,39 @@
+<!--
+title: Blog post cards
+description: Three article cards with a gradient cover, category, date in a time element, title, excerpt and author. The whole card is clickable.
+-->
+<section class="rounded-2xl bg-white px-6 py-16 dark:bg-slate-900">
+  <div class="mx-auto flex max-w-5xl items-end justify-between gap-4">
+    <h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">From the blog</h2>
+    <a href="#" class="text-sm font-semibold text-indigo-600 hover:text-indigo-500 dark:text-indigo-400">All posts <span aria-hidden="true">&rarr;</span></a>
+  </div>
+  <div class="mx-auto mt-10 grid max-w-5xl gap-8 md:grid-cols-3">
+    <article class="group relative flex flex-col overflow-hidden rounded-2xl ring-1 ring-slate-200 dark:ring-slate-800">
+      <div class="aspect-[16/9] bg-gradient-to-br from-indigo-500 to-sky-400" aria-hidden="true"></div>
+      <div class="flex flex-1 flex-col p-5">
+        <p class="flex items-center gap-2 text-xs"><span class="rounded-full bg-indigo-50 px-2 py-0.5 font-medium text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300">Laravel</span><time datetime="2026-12-02" class="text-slate-500 dark:text-slate-400">Dec 2, 2026</time></p>
+        <h3 class="mt-3 font-semibold text-slate-900 group-hover:text-indigo-600 dark:text-white dark:group-hover:text-indigo-400"><a href="#"><span class="absolute inset-0" aria-hidden="true"></span>Deploying Laravel to shared hosting without SSH</a></h3>
+        <p class="mt-2 line-clamp-3 flex-1 text-sm text-slate-600 dark:text-slate-400">A step-by-step guide for cPanel hosts: folders, the public directory, environment files and queues.</p>
+        <p class="mt-4 text-sm font-medium text-slate-900 dark:text-slate-200">Asim S. <span class="font-normal text-slate-500 dark:text-slate-400">&middot; 8 min read</span></p>
+      </div>
+    </article>
+    <article class="group relative flex flex-col overflow-hidden rounded-2xl ring-1 ring-slate-200 dark:ring-slate-800">
+      <div class="aspect-[16/9] bg-gradient-to-br from-emerald-500 to-lime-400" aria-hidden="true"></div>
+      <div class="flex flex-1 flex-col p-5">
+        <p class="flex items-center gap-2 text-xs"><span class="rounded-full bg-emerald-50 px-2 py-0.5 font-medium text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300">Ecommerce</span><time datetime="2026-11-20" class="text-slate-500 dark:text-slate-400">Nov 20, 2026</time></p>
+        <h3 class="mt-3 font-semibold text-slate-900 group-hover:text-indigo-600 dark:text-white dark:group-hover:text-indigo-400"><a href="#"><span class="absolute inset-0" aria-hidden="true"></span>Cutting cash on delivery returns in half</a></h3>
+        <p class="mt-2 line-clamp-3 flex-1 text-sm text-slate-600 dark:text-slate-400">Order confirmation calls, address checks and the WhatsApp message that changed everything.</p>
+        <p class="mt-4 text-sm font-medium text-slate-900 dark:text-slate-200">Sana K. <span class="font-normal text-slate-500 dark:text-slate-400">&middot; 6 min read</span></p>
+      </div>
+    </article>
+    <article class="group relative flex flex-col overflow-hidden rounded-2xl ring-1 ring-slate-200 dark:ring-slate-800">
+      <div class="aspect-[16/9] bg-gradient-to-br from-rose-500 to-amber-400" aria-hidden="true"></div>
+      <div class="flex flex-1 flex-col p-5">
+        <p class="flex items-center gap-2 text-xs"><span class="rounded-full bg-rose-50 px-2 py-0.5 font-medium text-rose-700 dark:bg-rose-500/15 dark:text-rose-300">Design</span><time datetime="2026-11-08" class="text-slate-500 dark:text-slate-400">Nov 8, 2026</time></p>
+        <h3 class="mt-3 font-semibold text-slate-900 group-hover:text-indigo-600 dark:text-white dark:group-hover:text-indigo-400"><a href="#"><span class="absolute inset-0" aria-hidden="true"></span>Dark mode with Tailwind CSS 4 in five minutes</a></h3>
+        <p class="mt-2 line-clamp-3 flex-1 text-sm text-slate-600 dark:text-slate-400">Use the class or media strategy, avoid the flash on load and keep contrast readable.</p>
+        <p class="mt-4 text-sm font-medium text-slate-900 dark:text-slate-200">Ali R. <span class="font-normal text-slate-500 dark:text-slate-400">&middot; 4 min read</span></p>
+      </div>
+    </article>
+  </div>
+</section>
