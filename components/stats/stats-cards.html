@@ -1,0 +1,42 @@
+<!--
+title: KPI cards with trends
+description: Dashboard stat cards with an icon, value, up or down trend badge (with text for screen readers) and a comparison line.
+-->
+<section class="rounded-2xl bg-slate-50 p-6 dark:bg-slate-950">
+  <h2 class="text-base font-semibold text-slate-900 dark:text-white">Last 30 days</h2>
+  <dl class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
+      <dt class="flex items-center gap-2 text-sm font-medium text-slate-600 dark:text-slate-400">
+        <span class="grid size-8 place-items-center rounded-lg bg-indigo-50 text-indigo-600 dark:bg-indigo-500/15 dark:text-indigo-300" aria-hidden="true"><svg class="size-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 2a1 1 0 0 1 1 1v1.07A4 4 0 0 1 14 8a1 1 0 1 1-2 0 2 2 0 0 0-2-2 2 2 0 0 0 0 4 4 4 0 0 1 1 7.87V19a1 1 0 1 1-2 0v-1.13A4 4 0 0 1 6 14a1 1 0 1 1 2 0 2 2 0 1 0 2-2 4 4 0 0 1-1-7.87V3a1 1 0 0 1 1-1Z"/></svg></span>
+        Revenue
+      </dt>
+      <dd class="mt-3 flex items-baseline justify-between gap-2">
+        <span class="text-2xl font-bold text-slate-900 dark:text-white">Rs 4.82M</span>
+        <span class="rounded-full bg-emerald-100 px-2 py-0.5 text-xs font-semibold text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300"><span class="sr-only">Increased by </span>12.4%</span>
+      </dd>
+      <dd class="mt-1 text-xs text-slate-500 dark:text-slate-400">vs Rs 4.29M last month</dd>
+    </div>
+    <div class="rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
+      <dt class="flex items-center gap-2 text-sm font-medium text-slate-600 dark:text-slate-400">
+        <span class="grid size-8 place-items-center rounded-lg bg-sky-50 text-sky-600 dark:bg-sky-500/15 dark:text-sky-300" aria-hidden="true"><svg class="size-4" viewBox="0 0 20 20" fill="currentColor"><path d="M3 4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1H3V4Zm0 3h14v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></svg></span>
+        Orders
+      </dt>
+      <dd class="mt-3 flex items-baseline justify-between gap-2">
+        <span class="text-2xl font-bold text-slate-900 dark:text-white">1,284</span>
+        <span class="rounded-full bg-emerald-100 px-2 py-0.5 text-xs font-semibold text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300"><span class="sr-only">Increased by </span>4.1%</span>
+      </dd>
+      <dd class="mt-1 text-xs text-slate-500 dark:text-slate-400">vs 1,233 last month</dd>
+    </div>
+    <div class="rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
+      <dt class="flex items-center gap-2 text-sm font-medium text-slate-600 dark:text-slate-400">
+        <span class="grid size-8 place-items-center rounded-lg bg-rose-50 text-rose-600 dark:bg-rose-500/15 dark:text-rose-300" aria-hidden="true"><svg class="size-4" viewBox="0 0 20 20" fill="currentColor"><path d="M4 4h12l-1.2 8.4A2 2 0 0 1 12.8 14H7.2a2 2 0 0 1-2-1.6L4 4Zm3 12a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm6 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Z"/></svg></span>
+        Returned COD orders
+      </dt>
+      <dd class="mt-3 flex items-baseline justify-between gap-2">
+        <span class="text-2xl font-bold text-slate-900 dark:text-white">6.2%</span>
+        <span class="rounded-full bg-rose-100 px-2 py-0.5 text-xs font-semibold text-rose-700 dark:bg-rose-500/15 dark:text-rose-300"><span class="sr-only">Up by </span>0.8 pts</span>
+      </dd>
+      <dd class="mt-1 text-xs text-slate-500 dark:text-slate-400">vs 5.4% last month</dd>
+    </div>
+  </dl>
+</section>
