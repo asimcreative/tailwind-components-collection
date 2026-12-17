@@ -9,6 +9,7 @@
 ![Components: 45](https://img.shields.io/badge/components-45-4f46e5)
 ![Dark mode](https://img.shields.io/badge/dark%20mode-yes-111827)
 ![No JavaScript](https://img.shields.io/badge/components-no%20JavaScript-brightgreen)
+[![CI](https://github.com/asimcreative/tailwind-components-collection/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/tailwind-components-collection/actions/workflows/ci.yml)
 
 ## What is inside
 
