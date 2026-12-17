@@ -1,8 +1,10 @@
-# Tailwind Components Collection
+# Tailwind Components Collection: 45 free Tailwind CSS 4 components with dark mode
 
-**45 free Tailwind CSS 4 components in plain HTML: hero sections, navbars, pricing tables, features, testimonials, calls to action, footers, forms, cards, stats, team, blog lists, ecommerce and application UI. Every component has dark mode. Preview them live, press Copy HTML, paste into your project.**
+Tailwind Components Collection is a free, open-source set of **45 Tailwind CSS 4 components in plain HTML** for web developers, built by [Muhammad Asim Saleem](https://www.asimsaleem.dev), that covers hero sections, navbars, pricing tables, features, testimonials, calls to action, footers, forms, cards, stats, team, blog lists, ecommerce and application UI, all with dark mode, ready to preview live and copy into your project.
 
 **Live demo:** <https://asimcreative.github.io/tailwind-components-collection/>
+
+**Get it:** open the demo and press **Copy HTML** on any component, or `git clone https://github.com/asimcreative/tailwind-components-collection.git`.
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Tailwind CSS 4](https://img.shields.io/badge/Tailwind%20CSS-4-38BDF8?logo=tailwindcss&logoColor=white)
@@ -10,6 +12,8 @@
 ![Dark mode](https://img.shields.io/badge/dark%20mode-yes-111827)
 ![No JavaScript](https://img.shields.io/badge/components-no%20JavaScript-brightgreen)
 [![CI](https://github.com/asimcreative/tailwind-components-collection/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/tailwind-components-collection/actions/workflows/ci.yml)
+
+![Tailwind Components Collection preview page with a how-to panel, category filters and the centered hero component](docs/screenshot.png)
 
 ## What is inside
 
@@ -122,13 +126,25 @@ New components and fixes are welcome.
 
 ## FAQ
 
-**Is this free for commercial projects?** Yes. MIT licence: use the components in client work, products and templates.
+### Is this free for commercial projects?
 
-**Do I need the Tailwind Play CDN or a build step?** Your project needs Tailwind CSS compiled the usual way (Vite, Laravel Mix, the Tailwind CLI or PostCSS). The demo page itself needs nothing: its CSS is already compiled.
+Yes. MIT licence: use the components in client work, products and templates.
 
-**Why are there no images?** So nothing breaks, nothing needs a licence and the snippets stay small. Swap in your own `<img>` tags (with `alt` text) where the illustrations are.
+### Do I need the Tailwind Play CDN or a build step?
 
-**Can I use them with React, Vue or Blade?** Yes. They are plain HTML. For JSX rename `class` to `className` and `for` to `htmlFor`. In Blade, turn repeated cards into a component and loop over your data.
+Your project needs Tailwind CSS compiled the usual way (Vite, Laravel Mix, the Tailwind CLI or PostCSS). The demo page itself needs nothing: its CSS is already compiled.
+
+### Do the components need JavaScript?
+
+No. The components are HTML and Tailwind classes only: the mobile menu and the FAQ accordion use `<details>`/`<summary>` and the dialog uses the native `<dialog>` element. Only the preview page uses a small script for the theme switch, search and copy buttons.
+
+### Why are there no images?
+
+So nothing breaks, nothing needs a licence and the snippets stay small. Swap in your own `<img>` tags (with `alt` text) where the illustrations are.
+
+### Can I use them with React, Vue or Blade?
+
+Yes. They are plain HTML. For JSX rename `class` to `className` and `for` to `htmlFor`. In Blade, turn repeated cards into a component and loop over your data.
 
 ## License
 
