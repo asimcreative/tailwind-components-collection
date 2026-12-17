@@ -29,7 +29,7 @@
     "url": "https://github.com/asimcreative/tailwind-components-collection.git"
   },
   "engines": {
-    "node": ">=20"
+    "node": "^22.22.0 || >=24.8.0"
   },
   "devDependencies": {
     "@tailwindcss/cli": "4.3.5",
