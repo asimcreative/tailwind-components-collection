@@ -2,6 +2,17 @@
 
 All notable changes to this project are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Security
+
+- The live demo no longer shows the Sign in form and the Split sign-up page as live forms, so the demo can't be mistaken for a real sign-in page. GitHub Pages now deploys from `.github/workflows/pages.yml`, which runs `scripts/build-pages.mjs`: in that copy the two components are light and dark screenshots (`docs/components/`) with a "View the HTML source" link, and `components/forms/login-form.html` and `components/forms/signup-split.html` are not published. The workflow fails if any published file has a password field or a "Continue with Google" style button. The files, and the local `index.html`, are unchanged.
+
+### Changed
+
+- `renderIndex`, `renderComponent` and `buildIndex` in `scripts/lib.mjs` take a `{ published }` option, and `SCREENSHOT_ONLY` lists the components shown as screenshots.
+- New `test/pages.test.mjs` checks the published copy.
+
 ## 1.0.1 - 2026-12-16
 
 ### Fixed

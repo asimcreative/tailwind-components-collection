@@ -4,6 +4,8 @@ Tailwind Components Collection is a free, open-source set of **45 Tailwind CSS 4
 
 **Live demo:** <https://asimcreative.github.io/tailwind-components-collection/>
 
+The sign-in form and the split sign-up page are not published as live previews, so they can't be mistaken for a real sign-in page; the demo shows screenshots instead. Download the repository or open the files locally to try them: [`login-form.html`](components/forms/login-form.html) ([screenshot](docs/components/login-form.webp)) and [`signup-split.html`](components/forms/signup-split.html) ([screenshot](docs/components/signup-split.webp)).
+
 **Get it:** open the demo and press **Copy HTML** on any component, or `git clone https://github.com/asimcreative/tailwind-components-collection.git`.
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
@@ -98,13 +100,16 @@ npm run dev       # rebuild on every change in components/, gallery/ or src/
 npm test
 ```
 
-`index.html` and the compiled `assets/tailwind.css` are committed, so GitHub Pages serves the site with no build step. Open `index.html` straight from the file system and it works too.
+`index.html` and the compiled `assets/tailwind.css` are committed, so you can open `index.html` straight from the file system with every component live, including the sign-in and sign-up forms.
+
+The live demo is published by `.github/workflows/pages.yml`, which runs `node scripts/build-pages.mjs _site`. That copy shows the sign-in form and the split sign-up page as screenshots from `docs/components/` with a link to their source instead of live previews, leaves their two files out, and fails if any published file has a password field or a "Continue with Google" style button.
 
 ### How it is built
 
 - `components/<category>/<slug>.html`: one component per file. The file starts with a comment holding its `title` and `description`.
 - `gallery/template.html`: the page around the components.
 - `scripts/build.mjs`: puts the components into the template (preview, copy button and escaped code for each), then runs the Tailwind CSS 4 CLI on `src/tailwind.css` to make a minified `assets/tailwind.css` with only the classes in use.
+- `scripts/build-pages.mjs`: the copy of the site for the live demo (see above). The screenshot-only components are listed in `SCREENSHOT_ONLY` in `scripts/lib.mjs`.
 - `assets/app.js`: the theme switch (saved in `localStorage`, set before first paint), copy buttons with a fallback for older browsers, and search.
 
 ### Tests
@@ -115,6 +120,7 @@ npm test
 - **Freshness checks**: `index.html` and `assets/tailwind.css` must match a fresh build byte for byte, so the committed CSS is never out of date.
 - **Component checks** for every file: dark mode classes; no scripts, inline handlers, inline styles or remote resources; placeholder links, emails and phone numbers only; ids prefixed with the component slug; every `for`, `aria-labelledby`, `aria-describedby` and `list` reference resolves; every button has a `type`; every form control has a label; every SVG is decorative or named.
 - **Page checks**: each component is on the page with a copy button and a code block that equals the source exactly; unique ids; working anchors; title, description, canonical and Open Graph tags; only local, relative assets; `.nojekyll`; and the theme, copy and search code.
+- **Published copy checks**: the copy built by `scripts/build-pages.mjs` has no password field or social sign-in button, leaves out the two credential components, shows their screenshots with a source link, keeps every other component live, and passes html-validate.
 
 ## Contributing
 

@@ -31,6 +31,17 @@ export const CATEGORIES = [
   { key: 'app-ui', title: 'Application UI' },
 ];
 
+/**
+ * Credential forms. The published site (scripts/build-pages.mjs) shows a
+ * screenshot of these instead of a live preview and does not publish the
+ * files, so the demo can't be mistaken for a real sign-in page. The files stay
+ * in the repository and in the local index.html.
+ */
+export const SCREENSHOT_ONLY = {
+  'login-form': { width: 1154, height: 653 },
+  'signup-split': { width: 1154, height: 553 },
+};
+
 const META_RE = /^\s*<!--([\s\S]*?)-->\s*/;
 
 /**
@@ -105,8 +116,9 @@ function indent(text, spaces) {
     .join('\n');
 }
 
-export function renderComponent(c) {
+export function renderComponent(c, { published = false } = {}) {
   const id = `c-${c.slug}`;
+  if (published && SCREENSHOT_ONLY[c.slug]) return renderScreenshot(c);
   return `<article id="${id}" class="component scroll-mt-24 rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900" data-title="${escapeHtml(c.title.toLowerCase())} ${escapeHtml(c.category)}" aria-labelledby="${id}-title">
   <header class="flex flex-wrap items-start justify-between gap-3 border-b border-slate-200 p-4 sm:px-6 dark:border-slate-800">
     <div class="min-w-0">
@@ -128,7 +140,28 @@ ${indent(c.html, 4)}
 </article>`;
 }
 
-export function renderIndex(template, components) {
+/** A component shown as a screenshot, light and dark, with a link to its source. */
+function renderScreenshot(c) {
+  const id = `c-${c.slug}`;
+  const { width, height } = SCREENSHOT_ONLY[c.slug];
+  const alt = `Screenshot of the ${escapeHtml(c.title)} component`;
+  return `<article id="${id}" class="component scroll-mt-24 rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900" data-title="${escapeHtml(c.title.toLowerCase())} ${escapeHtml(c.category)}" aria-labelledby="${id}-title">
+  <header class="flex flex-wrap items-start justify-between gap-3 border-b border-slate-200 p-4 sm:px-6 dark:border-slate-800">
+    <div class="min-w-0">
+      <h3 id="${id}-title" class="text-base font-semibold text-slate-900 dark:text-white"><a href="#${id}" class="hover:underline">${escapeHtml(c.title)}</a></h3>
+      <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">${escapeHtml(c.description)}</p>
+    </div>
+    <a href="${REPO_URL}/blob/main/${c.file}" class="inline-flex shrink-0 items-center gap-2 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700">View the HTML source</a>
+  </header>
+  <figure class="bg-slate-50 p-4 sm:p-6 dark:bg-slate-950">
+    <img src="docs/components/${c.slug}.webp" alt="${alt}" width="${width}" height="${height}" loading="lazy" class="mx-auto block h-auto max-w-full rounded-2xl dark:hidden">
+    <img src="docs/components/${c.slug}-dark.webp" alt="${alt}" width="${width}" height="${height}" loading="lazy" class="mx-auto hidden h-auto max-w-full rounded-2xl dark:block">
+    <figcaption class="mt-4 text-center text-sm text-slate-600 dark:text-slate-400">Shown as a screenshot so it can't be mistaken for a real sign-in page. Download the repository or open <code>${escapeHtml(c.file)}</code> locally to try it.</figcaption>
+  </figure>
+</article>`;
+}
+
+export function renderIndex(template, components, { published = false } = {}) {
   const used = CATEGORIES.filter((cat) => components.some((c) => c.category === cat.key));
   const nav = used
     .map(
@@ -138,7 +171,7 @@ export function renderIndex(template, components) {
     .join('\n          ');
   const sections = used
     .map((cat) => {
-      const items = components.filter((c) => c.category === cat.key).map(renderComponent).join('\n\n');
+      const items = components.filter((c) => c.category === cat.key).map((c) => renderComponent(c, { published })).join('\n\n');
       return `<section id="cat-${cat.key}" class="category scroll-mt-24" aria-labelledby="cat-${cat.key}-title">
   <h2 id="cat-${cat.key}-title" class="mb-6 text-2xl font-bold tracking-tight text-slate-900 dark:text-white">${escapeHtml(cat.title)}</h2>
   <div class="space-y-10">
@@ -154,9 +187,9 @@ ${indent(items, 4)}
   });
 }
 
-export async function buildIndex() {
+export async function buildIndex({ published = false } = {}) {
   const [template, components] = await Promise.all([readFile(TEMPLATE, 'utf8'), loadComponents()]);
-  return { html: renderIndex(template, components), components };
+  return { html: renderIndex(template, components, { published }), components };
 }
 
 /** Run the Tailwind CLI and return the compiled CSS. */
