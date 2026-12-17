@@ -38,7 +38,7 @@ export const CATEGORIES = [
  * in the repository and in the local index.html.
  */
 export const SCREENSHOT_ONLY = {
-  'login-form': { width: 1154, height: 653 },
+  'login-form': { width: 1304, height: 652 },
   'signup-split': { width: 1154, height: 553 },
 };
 

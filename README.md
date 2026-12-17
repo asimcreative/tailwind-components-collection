@@ -102,7 +102,7 @@ npm test
 
 `index.html` and the compiled `assets/tailwind.css` are committed, so you can open `index.html` straight from the file system with every component live, including the sign-in and sign-up forms.
 
-The live demo is published by `.github/workflows/pages.yml`, which runs `node scripts/build-pages.mjs _site`. That copy shows the sign-in form and the split sign-up page as screenshots from `docs/components/` with a link to their source instead of live previews, leaves their two files out, and fails if any published file has a password field or a "Continue with Google" style button.
+The live demo is published by `.github/workflows/pages.yml`, which runs `node scripts/build-pages.mjs _site`. That copy shows the sign-in form and the split sign-up page as screenshots from `docs/components/` with a link to their source instead of live previews, leaves their two files out (the Google button in the sign-in screenshot is blurred), and fails if any published file has a password field or a "Continue with Google" style button.
 
 ### How it is built
 
