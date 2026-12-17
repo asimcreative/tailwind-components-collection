@@ -32,46 +32,30 @@
 
 Every component:
 
-- Is **plain HTML with Tailwind CSS 4 utility classes**. Nothing to install
-  except Tailwind itself.
+- Is **plain HTML with Tailwind CSS 4 utility classes**. Nothing to install except Tailwind itself.
 - Supports **dark mode** with `dark:` variants.
 - Is **responsive** from 360 px phones to wide screens.
-- Needs **no JavaScript**. The mobile menu and the FAQ accordion use
-  `<details>`/`<summary>`; the dialog uses the native `<dialog>` element.
-- Uses **no images or icon fonts**. Icons, logos and illustrations are inline
-  SVG; avatars are initials.
-- Is **accessible**: labelled form controls, real tables with headers,
-  `aria-current` in navigation, screen reader text for icon buttons, ratings
-  and trends, and visible focus rings.
-- Uses **placeholder content** (`example.com` emails, `0300 0000000` phone
-  numbers, `#` links) that you replace with your own.
+- Needs **no JavaScript**. The mobile menu and the FAQ accordion use `<details>`/`<summary>`; the dialog uses the native `<dialog>` element.
+- Uses **no images or icon fonts**. Icons, logos and illustrations are inline SVG; avatars are initials.
+- Is **accessible**: labelled form controls, real tables with headers, `aria-current` in navigation, screen reader text for icon buttons, ratings and trends, and visible focus rings.
+- Uses **placeholder content** (`example.com` emails, `0300 0000000` phone numbers, `#` links) that you replace with your own.
 
-A few components are made for Pakistani projects, and are just as useful as
-patterns elsewhere: prices in **PKR**, a checkout with **cash on delivery,
-JazzCash and Easypaisa**, provinces and cities, and an **Urdu right-to-left**
-hero with `lang="ur"` and `dir="rtl"`.
+A few components are made for Pakistani projects, and are just as useful as patterns elsewhere: prices in **PKR**, a checkout with **cash on delivery, JazzCash and Easypaisa**, provinces and cities, and an **Urdu right-to-left** hero with `lang="ur"` and `dir="rtl"`.
 
 ## How to use a component
 
-1. Open the [live demo](https://asimcreative.github.io/tailwind-components-collection/)
-   and find a component (use the search box or the category chips).
+1. Open the [live demo](https://asimcreative.github.io/tailwind-components-collection/) and find a component (use the search box or the category chips).
 2. Press **Copy HTML** (or open **Show code**).
 3. Paste it into any page of a project that uses Tailwind CSS 4.
-4. Replace the text, links and colours. The main colour is `indigo`; a search
-   and replace of `indigo-` with `emerald-`, `sky-` or your brand colour
-   rethemes a component.
+4. Replace the text, links and colours. The main colour is `indigo`; a search and replace of `indigo-` with `emerald-`, `sky-` or your brand colour rethemes a component.
 
-You can also copy the files directly from [`components/`](components/), one
-HTML file per component.
+You can also copy the files directly from [`components/`](components/), one HTML file per component.
 
 ### Dark mode
 
-The components use `dark:` classes. Tailwind 4 turns them on with the
-`prefers-color-scheme` media query by default, so they follow the visitor's
-system setting with no extra work.
+The components use `dark:` classes. Tailwind 4 turns them on with the `prefers-color-scheme` media query by default, so they follow the visitor's system setting with no extra work.
 
-To control dark mode with a class on `<html>` instead (like the theme switch
-on the demo page), add this to your main CSS file:
+To control dark mode with a class on `<html>` instead (like the theme switch on the demo page), add this to your main CSS file:
 
 ```css
 @import "tailwindcss";
@@ -80,25 +64,17 @@ on the demo page), add this to your main CSS file:
 
 ### Tailwind CSS versions
 
-The markup is written for **Tailwind CSS 4** (for example `size-*`,
-`has-[:checked]:`, `text-balance` and the v4 `ring`, `outline` and `shadow`
-defaults). Most components also work on Tailwind 3.4, but check focus rings and
-borders if you use them there.
+The markup is written for **Tailwind CSS 4** (for example `size-*`, `has-[:checked]:`, `text-balance` and the v4 `ring`, `outline` and `shadow` defaults). Most components also work on Tailwind 3.4, but check focus rings and borders if you use them there.
 
 ### Forms in Laravel, WordPress or anything else
 
-Forms post to `#` with `method="post"`. Set your own `action`, and add your
-framework's CSRF field, e.g. `@csrf` in Laravel Blade or `wp_nonce_field()` in
-WordPress. Field names (`name`, `email`, `phone`, `city`, ...) are already set.
+Forms post to `#` with `method="post"`. Set your own `action`, and add your framework's CSRF field, e.g. `@csrf` in Laravel Blade or `wp_nonce_field()` in WordPress. Field names (`name`, `email`, `phone`, `city`, ...) are already set.
 
-In the live preview the forms do not submit: the gallery script cancels the
-submit and shows a small "Demo only" note, because GitHub Pages answers a form
-POST with an error. The HTML you copy is unchanged.
+In the live preview the forms do not submit: the gallery script cancels the submit and shows a small "Demo only" note, because GitHub Pages answers a form POST with an error. The HTML you copy is unchanged.
 
 ### The confirm dialog
 
-The preview shows the `<dialog>` open. In your page, remove the `open`
-attribute and the wrapper, then open it with JavaScript:
+The preview shows the `<dialog>` open. In your page, remove the `open` attribute and the wrapper, then open it with JavaScript:
 
 ```html
 <button type="button" onclick="document.getElementById('delete-dialog').showModal()">Delete</button>
@@ -118,69 +94,41 @@ npm run dev       # rebuild on every change in components/, gallery/ or src/
 npm test
 ```
 
-`index.html` and the compiled `assets/tailwind.css` are committed, so GitHub
-Pages serves the site with no build step. Open `index.html` straight from the
-file system and it works too.
+`index.html` and the compiled `assets/tailwind.css` are committed, so GitHub Pages serves the site with no build step. Open `index.html` straight from the file system and it works too.
 
 ### How it is built
 
-- `components/<category>/<slug>.html`: one component per file. The file starts
-  with a comment holding its `title` and `description`.
+- `components/<category>/<slug>.html`: one component per file. The file starts with a comment holding its `title` and `description`.
 - `gallery/template.html`: the page around the components.
-- `scripts/build.mjs`: puts the components into the template (preview, copy
-  button and escaped code for each), then runs the Tailwind CSS 4 CLI on
-  `src/tailwind.css` to make a minified `assets/tailwind.css` with only the
-  classes in use.
-- `assets/app.js`: the theme switch (saved in `localStorage`, set before first
-  paint), copy buttons with a fallback for older browsers, and search.
+- `scripts/build.mjs`: puts the components into the template (preview, copy button and escaped code for each), then runs the Tailwind CSS 4 CLI on `src/tailwind.css` to make a minified `assets/tailwind.css` with only the classes in use.
+- `assets/app.js`: the theme switch (saved in `localStorage`, set before first paint), copy buttons with a fallback for older browsers, and search.
 
 ### Tests
 
 `npm test` runs:
 
-- **html-validate** on `index.html` (recommended rules, including the WCAG
-  checks).
-- **Freshness checks**: `index.html` and `assets/tailwind.css` must match a
-  fresh build byte for byte, so the committed CSS is never out of date.
-- **Component checks** for every file: dark mode classes; no scripts, inline
-  handlers, inline styles or remote resources; placeholder links, emails and
-  phone numbers only; ids prefixed with the component slug; every `for`,
-  `aria-labelledby`, `aria-describedby` and `list` reference resolves; every
-  button has a `type`; every form control has a label; every SVG is
-  decorative or named.
-- **Page checks**: each component is on the page with a copy button and a code
-  block that equals the source exactly; unique ids; working anchors; title,
-  description, canonical and Open Graph tags; only local, relative assets;
-  `.nojekyll`; and the theme, copy and search code.
+- **html-validate** on `index.html` (recommended rules, including the WCAG checks).
+- **Freshness checks**: `index.html` and `assets/tailwind.css` must match a fresh build byte for byte, so the committed CSS is never out of date.
+- **Component checks** for every file: dark mode classes; no scripts, inline handlers, inline styles or remote resources; placeholder links, emails and phone numbers only; ids prefixed with the component slug; every `for`, `aria-labelledby`, `aria-describedby` and `list` reference resolves; every button has a `type`; every form control has a label; every SVG is decorative or named.
+- **Page checks**: each component is on the page with a copy button and a code block that equals the source exactly; unique ids; working anchors; title, description, canonical and Open Graph tags; only local, relative assets; `.nojekyll`; and the theme, copy and search code.
 
 ## Contributing
 
 New components and fixes are welcome.
 
-1. Add `components/<category>/<slug>.html` with the metadata comment, using
-   ids that start with `<slug>-`.
-2. Run `npm run build`, check it in light and dark mode at 360 px and on a
-   desktop, then run `npm test`.
+1. Add `components/<category>/<slug>.html` with the metadata comment, using ids that start with `<slug>-`.
+2. Run `npm run build`, check it in light and dark mode at 360 px and on a desktop, then run `npm test`.
 3. Open a pull request with a screenshot.
 
 ## FAQ
 
-**Is this free for commercial projects?**
-Yes. MIT licence: use the components in client work, products and templates.
+**Is this free for commercial projects?** Yes. MIT licence: use the components in client work, products and templates.
 
-**Do I need the Tailwind Play CDN or a build step?**
-Your project needs Tailwind CSS compiled the usual way (Vite, Laravel Mix,
-the Tailwind CLI or PostCSS). The demo page itself needs nothing: its CSS is
-already compiled.
+**Do I need the Tailwind Play CDN or a build step?** Your project needs Tailwind CSS compiled the usual way (Vite, Laravel Mix, the Tailwind CLI or PostCSS). The demo page itself needs nothing: its CSS is already compiled.
 
-**Why are there no images?**
-So nothing breaks, nothing needs a licence and the snippets stay small. Swap in
-your own `<img>` tags (with `alt` text) where the illustrations are.
+**Why are there no images?** So nothing breaks, nothing needs a licence and the snippets stay small. Swap in your own `<img>` tags (with `alt` text) where the illustrations are.
 
-**Can I use them with React, Vue or Blade?**
-Yes. They are plain HTML. For JSX rename `class` to `className` and `for` to
-`htmlFor`. In Blade, turn repeated cards into a component and loop over your
-data.
+**Can I use them with React, Vue or Blade?** Yes. They are plain HTML. For JSX rename `class` to `className` and `for` to `htmlFor`. In Blade, turn repeated cards into a component and loop over your data.
 
 ## License
 
