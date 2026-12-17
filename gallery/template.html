@@ -7,19 +7,98 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>Tailwind CSS 4 Components: {{COUNT}} free UI blocks with dark mode</title>
-  <meta name="description" content="{{COUNT}} free Tailwind CSS 4 components in plain HTML: hero sections, navbars, pricing tables, features, testimonials, CTAs, footers, forms, cards, stats, team, blog and ecommerce. Live preview, dark mode, copy the HTML.">
+  <meta name="description" content="{{COUNT}} free Tailwind CSS 4 components in plain HTML: heroes, navbars, pricing tables, forms, cards, ecommerce and app UI. Dark mode, live preview, copy HTML.">
   <link rel="canonical" href="https://asimcreative.github.io/tailwind-components-collection/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tailwind Components Collection">
   <meta property="og:title" content="Tailwind CSS Components: {{COUNT}} free Tailwind 4 UI components">
   <meta property="og:description" content="Copy-paste Tailwind CSS 4 components with dark mode: heroes, navbars, pricing, features, testimonials, forms, ecommerce and app UI.">
   <meta property="og:url" content="https://asimcreative.github.io/tailwind-components-collection/">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://asimcreative.github.io/tailwind-components-collection/docs/screenshot.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="Tailwind Components Collection preview page with category filters and a live hero component">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Tailwind Components Collection">
   <meta name="twitter:description" content="{{COUNT}} free Tailwind CSS 4 components with dark mode and copy buttons.">
   <meta name="author" content="Muhammad Asim Saleem">
   <meta name="theme-color" content="#4f46e5">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M8 13c1.3-3.3 3.6-5 7-5 5 0 5.6 3.8 8.1 4.4 1.7.4 3.2-.3 4.4-1.9-1.3 3.3-3.6 5-7 5-5 0-5.6-3.8-8.1-4.4-1.7-.4-3.2.3-4.4 1.9Zm-4 8c1.3-3.3 3.6-5 7-5 5 0 5.6 3.8 8.1 4.4 1.7.4 3.2-.3 4.4-1.9-1.3 3.3-3.6 5-7 5-5 0-5.6-3.8-8.1-4.4-1.7-.4-3.2.3-4.4 1.9Z' fill='%23fff'/%3E%3C/svg%3E">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "Tailwind Components Collection",
+  "alternateName": "Free Tailwind CSS 4 components",
+  "url": "https://asimcreative.github.io/tailwind-components-collection/",
+  "description": "Free, open-source Tailwind CSS 4 components in plain HTML with dark mode: hero sections, navbars, pricing tables, features, testimonials, calls to action, footers, forms, cards, stats, team, blog lists, ecommerce and application UI.",
+  "image": "https://asimcreative.github.io/tailwind-components-collection/docs/screenshot.png",
+  "codeRepository": "https://github.com/asimcreative/tailwind-components-collection",
+  "programmingLanguage": [
+    "HTML",
+    "CSS"
+  ],
+  "license": "https://opensource.org/licenses/MIT",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev",
+    "sameAs": [
+      "https://github.com/asimcreative",
+      "https://www.linkedin.com/in/asimcreative"
+    ]
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is it free for commercial projects?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The components are MIT licensed, so you can use them in client work, products and templates."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a build step to use the components?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your project needs Tailwind CSS 4 compiled the usual way, with Vite, Laravel Mix, the Tailwind CLI or PostCSS. This preview page needs nothing, because its CSS is already compiled."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do the components need JavaScript?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The components are HTML and Tailwind classes only, including the mobile navbar menu. Only this preview page uses a small script for the theme switch, search and copy buttons."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use them with React, Vue or Laravel Blade?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. They are plain HTML. For JSX rename class to className and for to htmlFor. In Blade, turn repeated cards into a component and loop over your data."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are there no images?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "So nothing breaks, nothing needs a licence and the snippets stay small. Swap in your own img tags with alt text where the illustrations are."
+      }
+    }
+  ]
+}
+  </script>
   <link rel="stylesheet" href="assets/tailwind.css">
   <script>
     // Set the theme before the first paint to avoid a flash.
@@ -37,7 +116,7 @@
   <a href="#components" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-indigo-600 focus:px-4 focus:py-2 focus:text-white">Skip to the components</a>
 
   <header class="border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
-    <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+    <div class="px-[clamp(16px,3vw,48px)] py-12 sm:py-16">
       <div class="flex items-start justify-between gap-4">
         <p class="text-sm font-semibold text-indigo-600 dark:text-indigo-400">Open source &middot; MIT licence &middot; Tailwind CSS 4</p>
         <button type="button" id="theme-toggle" class="inline-flex shrink-0 items-center gap-2 rounded-lg border border-slate-300 px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800" aria-pressed="false">
@@ -46,23 +125,35 @@
           <span id="theme-label">Dark mode</span>
         </button>
       </div>
-      <h1 class="mt-4 text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl dark:text-white">Tailwind Components Collection</h1>
-      <p class="mt-4 max-w-3xl text-lg text-slate-600 dark:text-slate-300">{{COUNT}} free, responsive <strong class="font-semibold text-slate-900 dark:text-white">Tailwind CSS 4 components</strong> in plain HTML: hero sections, navbars, pricing tables, features, testimonials, calls to action, footers, forms, cards, stats, team, blog lists, ecommerce and application UI. Every component supports dark mode. Preview it here, press <em>Copy HTML</em> and paste it into your project.</p>
-      <ul class="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-600 dark:text-slate-400">
-        <li class="flex items-center gap-2"><span class="size-1.5 rounded-full bg-indigo-500" aria-hidden="true"></span>No JavaScript needed in the components</li>
-        <li class="flex items-center gap-2"><span class="size-1.5 rounded-full bg-indigo-500" aria-hidden="true"></span>Light and dark mode</li>
-        <li class="flex items-center gap-2"><span class="size-1.5 rounded-full bg-indigo-500" aria-hidden="true"></span>Accessible markup and focus styles</li>
-        <li class="flex items-center gap-2"><span class="size-1.5 rounded-full bg-indigo-500" aria-hidden="true"></span>No images, icons are inline SVG</li>
-      </ul>
-      <p class="mt-8 flex flex-wrap gap-3">
-        <a href="https://github.com/asimcreative/tailwind-components-collection" class="inline-flex items-center rounded-lg bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">View on GitHub</a>
-        <a href="#components" class="inline-flex items-center rounded-lg border border-slate-300 px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800">Browse components</a>
-      </p>
+      <div class="grid gap-10 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:items-start">
+        <div>
+          <h1 class="mt-4 text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl dark:text-white">Tailwind Components Collection</h1>
+          <p class="mt-4 max-w-3xl text-lg text-slate-600 dark:text-slate-300">{{COUNT}} free, responsive <strong class="font-semibold text-slate-900 dark:text-white">Tailwind CSS 4 components</strong> in plain HTML: hero sections, navbars, pricing tables, features, testimonials, calls to action, footers, forms, cards, stats, team, blog lists, ecommerce and application UI. Every component supports dark mode. Preview it here, press <em>Copy HTML</em> and paste it into your project.</p>
+          <ul class="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-600 dark:text-slate-400">
+            <li class="flex items-center gap-2"><span class="size-1.5 rounded-full bg-indigo-500" aria-hidden="true"></span>No JavaScript needed in the components</li>
+            <li class="flex items-center gap-2"><span class="size-1.5 rounded-full bg-indigo-500" aria-hidden="true"></span>Light and dark mode</li>
+            <li class="flex items-center gap-2"><span class="size-1.5 rounded-full bg-indigo-500" aria-hidden="true"></span>Accessible markup and focus styles</li>
+            <li class="flex items-center gap-2"><span class="size-1.5 rounded-full bg-indigo-500" aria-hidden="true"></span>No images, icons are inline SVG</li>
+          </ul>
+          <p class="mt-8 flex flex-wrap gap-3">
+            <a href="https://github.com/asimcreative/tailwind-components-collection" class="inline-flex items-center rounded-lg bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">View on GitHub</a>
+            <a href="#components" class="inline-flex items-center rounded-lg border border-slate-300 px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800">Browse components</a>
+          </p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 lg:mt-4 dark:border-slate-800 dark:bg-slate-950">
+          <h2 id="how-title" class="text-lg font-semibold text-slate-900 dark:text-white">How to use a component</h2>
+          <ol class="mt-4 space-y-4 text-sm text-slate-600 dark:text-slate-400">
+            <li class="flex gap-3"><span class="flex size-7 shrink-0 items-center justify-center rounded-full bg-indigo-600 text-sm font-semibold text-white" aria-hidden="true">1</span><span><strong class="font-semibold text-slate-900 dark:text-white">Find it.</strong> Search by name or jump to a category in the bar below.</span></li>
+            <li class="flex gap-3"><span class="flex size-7 shrink-0 items-center justify-center rounded-full bg-indigo-600 text-sm font-semibold text-white" aria-hidden="true">2</span><span><strong class="font-semibold text-slate-900 dark:text-white">Copy it.</strong> Press <em>Copy HTML</em>, or open <em>Show code</em> to read the markup first.</span></li>
+            <li class="flex gap-3"><span class="flex size-7 shrink-0 items-center justify-center rounded-full bg-indigo-600 text-sm font-semibold text-white" aria-hidden="true">3</span><span><strong class="font-semibold text-slate-900 dark:text-white">Paste it.</strong> Drop it into any page of a project that compiles Tailwind CSS 4, then change the text, links and colours.</span></li>
+          </ol>
+        </div>
+      </div>
     </div>
   </header>
 
   <div class="sticky top-0 z-40 border-b border-slate-200 bg-slate-100/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
-    <div class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3 sm:px-6 lg:flex-row lg:items-center">
+    <div class="flex flex-col gap-3 px-[clamp(16px,3vw,48px)] py-3 lg:flex-row lg:items-center">
       <label for="search" class="sr-only">Search components</label>
       <input id="search" type="search" placeholder="Search {{COUNT}} components..." autocomplete="off" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/30 focus:outline-none lg:w-72 dark:border-slate-700 dark:bg-slate-900 dark:text-white">
       <nav aria-label="Categories" class="-mx-1 overflow-x-auto">
@@ -73,16 +164,44 @@
     </div>
   </div>
 
-  <main id="components" class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+  <main id="components" class="px-[clamp(16px,3vw,48px)] py-12">
     <p id="search-status" class="sr-only" role="status" aria-live="polite"></p>
     <p id="no-results" class="hidden rounded-xl border border-dashed border-slate-300 p-8 text-center text-slate-600 dark:border-slate-700 dark:text-slate-400">No component matches that search.</p>
     <div class="space-y-16">
       {{SECTIONS}}
     </div>
+
+    <section id="about" class="mt-20 scroll-mt-24" aria-labelledby="about-title">
+      <h2 id="about-title" class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">About this collection</h2>
+      <p class="mt-4 text-slate-600 dark:text-slate-300">Tailwind Components Collection is a free, open-source set of {{COUNT}} responsive Tailwind CSS 4 components in plain HTML, built by <a href="https://www.asimsaleem.dev" class="font-medium text-indigo-600 hover:underline dark:text-indigo-400">Muhammad Asim Saleem</a> for developers who want ready-made landing page, ecommerce and application UI blocks with dark mode. Preview each one here, copy the HTML and paste it into any project that uses Tailwind CSS 4. The source is on <a href="https://github.com/asimcreative/tailwind-components-collection" class="font-medium text-indigo-600 hover:underline dark:text-indigo-400">GitHub</a>.</p>
+      <h2 id="faq-title" class="mt-12 text-2xl font-bold tracking-tight text-slate-900 dark:text-white">Frequently asked questions</h2>
+      <div class="mt-6 grid gap-4 sm:grid-cols-[repeat(auto-fit,minmax(min(100%,300px),1fr))]">
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+          <h3 class="text-base font-semibold text-slate-900 dark:text-white">Is it free for commercial projects?</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Yes. The components are MIT licensed, so you can use them in client work, products and templates.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+          <h3 class="text-base font-semibold text-slate-900 dark:text-white">Do I need a build step to use the components?</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Your project needs Tailwind CSS 4 compiled the usual way, with Vite, Laravel Mix, the Tailwind CLI or PostCSS. This preview page needs nothing, because its CSS is already compiled.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+          <h3 class="text-base font-semibold text-slate-900 dark:text-white">Do the components need JavaScript?</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">No. The components are HTML and Tailwind classes only, including the mobile navbar menu. Only this preview page uses a small script for the theme switch, search and copy buttons.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+          <h3 class="text-base font-semibold text-slate-900 dark:text-white">Can I use them with React, Vue or Laravel Blade?</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Yes. They are plain HTML. For JSX rename <code>class</code> to <code>className</code> and <code>for</code> to <code>htmlFor</code>. In Blade, turn repeated cards into a component and loop over your data.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+          <h3 class="text-base font-semibold text-slate-900 dark:text-white">Why are there no images?</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">So nothing breaks, nothing needs a licence and the snippets stay small. Swap in your own <code>img</code> tags with alt text where the illustrations are.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="border-t border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
-    <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-8 text-sm text-slate-600 sm:flex-row sm:justify-between sm:px-6 dark:text-slate-400">
+    <div class="flex flex-col gap-2 px-[clamp(16px,3vw,48px)] py-8 text-sm text-slate-600 sm:flex-row sm:justify-between dark:text-slate-400">
       <p>Built by <a href="https://www.asimsaleem.dev" class="font-medium text-indigo-600 hover:underline dark:text-indigo-400">Asim Saleem</a>. {{COUNT}} components in {{CATEGORY_COUNT}} categories, MIT licensed.</p>
       <p><a href="https://github.com/asimcreative/tailwind-components-collection" class="font-medium text-indigo-600 hover:underline dark:text-indigo-400">Source on GitHub</a></p>
     </div>
