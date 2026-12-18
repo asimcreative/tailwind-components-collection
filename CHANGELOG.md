@@ -13,6 +13,10 @@ All notable changes to this project are documented in this file. The format foll
 - `renderIndex`, `renderComponent` and `buildIndex` in `scripts/lib.mjs` take a `{ published }` option, and `SCREENSHOT_ONLY` lists the components shown as screenshots.
 - New `test/pages.test.mjs` checks the published copy.
 
+### Fixed
+
+- Screen readers announced only the first Copy HTML: later copies set the status region to the same text, so nothing changed and nothing was said. The region is now cleared and set again on every copy. A failed copy (for example when clipboard access is blocked) is announced too, with a hint to press Ctrl+C on the selected code; before, only the button label changed. New `test/copy-status.test.mjs` covers both.
+
 ## 1.0.1 - 2026-12-16
 
 ### Fixed
