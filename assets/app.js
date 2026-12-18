@@ -25,6 +25,15 @@
 
   // Copy buttons
   var status = document.getElementById('copy-status');
+  // Clear the live region first: screen readers do not announce a status that
+  // is set to the text it already has, so a second copy would be silent.
+  function announce(message) {
+    if (!status) return;
+    status.textContent = '';
+    setTimeout(function () {
+      status.textContent = message;
+    }, 50);
+  }
   function fallbackCopy(text) {
     var area = document.createElement('textarea');
     area.value = text;
@@ -57,10 +66,11 @@
     copy(code.textContent).then(
       function () {
         if (text) text.textContent = 'Copied!';
-        if (status) status.textContent = 'HTML copied to the clipboard';
+        announce('HTML copied to the clipboard');
       },
       function () {
         if (text) text.textContent = 'Press Ctrl+C';
+        announce('Could not copy. The code is selected: press Ctrl+C to copy it.');
         var details = code.closest('details');
         if (details) details.open = true;
         var range = document.createRange();
